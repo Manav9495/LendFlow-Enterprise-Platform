@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Approval Matrix · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow approval matrix - delegated authorities, limits and maker-checker conditions.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Approval Matrix · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow approval matrix - delegated authorities, limits and maker-checker conditions.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="approval" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Underwriting &amp; Risk</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="check-square"></i>Approval Matrix</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Approval Matrix &amp; Delegated Authority</h1>
+              <p class="hero-sub">Maker-checker levels, sanction limits and conditional authorities for every credit decision.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="history"></i>Version History</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="plus"></i>New Level</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Active Matrices</span><span class="kpi-icon violet"><i class="icon" data-icon="git-branch"></i></span></div>
+            <div class="kpi-value num">18</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Retail 8 · MSME 6 · Corporate 4</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Auto-Approvals (MTD)</span><span class="kpi-icon green"><i class="icon" data-icon="zap"></i></span></div>
+            <div class="kpi-value num">412</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+22 vs last month</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Open Deviations</span><span class="kpi-icon red"><i class="icon" data-icon="alert-triangle"></i></span></div>
+            <div class="kpi-value num">14</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>All require L2 sign-off</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Approval Time</span><span class="kpi-icon dark"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">2.4 <small>Hrs</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Within 4h policy SLA</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Delegated Authority Levels</h2>
+              <span class="chip chip-violet">v4.2</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>Sanction</button>
+              <button class="queue-tab" type="button" data-tab>Deviation</button>
+              <button class="queue-tab" type="button" data-tab>Write-off</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Level</th><th>Authority</th><th>Role</th><th>Max Limit</th><th>Conditions</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="chip chip-gray">L1</span></td>
+                  <td><div class="cell-main">Credit Officer</div><div class="cell-sub">Single signer</div></td>
+                  <td>MSME Desk</td>
+                  <td class="cell-strong num">₹25 L</td>
+                  <td>Bureau ≥ 700 · DTI ≤ 45%</td>
+                  <td><span class="status status-green"><span class="dot"></span>Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="chip chip-gray">L2</span></td>
+                  <td><div class="cell-main">Desk Head</div><div class="cell-sub">Maker-checker</div></td>
+                  <td>Underwriting</td>
+                  <td class="cell-strong num">₹1 Cr</td>
+                  <td>Deviation sign-off allowed</td>
+                  <td><span class="status status-green"><span class="dot"></span>Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="chip chip-gray">L3</span></td>
+                  <td><div class="cell-main">Credit Committee</div><div class="cell-sub">3-member quorum</div></td>
+                  <td>Risk &amp; Credit</td>
+                  <td class="cell-strong num">₹5 Cr</td>
+                  <td>Co-lending requires partner consent</td>
+                  <td><span class="status status-green"><span class="dot"></span>Active</span></td>
+                </tr>
+                <tr>
+                  <td><span class="chip chip-gray">L4</span></td>
+                  <td><div class="cell-main">Board Sub-Committee</div><div class="cell-sub">Quarterly review</div></td>
+                  <td>Board</td>
+                  <td class="cell-strong num">₹25 Cr</td>
+                  <td>Policy exceptions only</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Under review</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">18 matrices · governed by Maker-Checker policy v4.2</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

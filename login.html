@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · LendFlow Enterprise Platform</title>
+  <meta name="description" content="Sign in to the LendFlow Enterprise lending and underwriting console.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Sign in · LendFlow Enterprise Platform">
+  <meta property="og:description" content="Sign in to the LendFlow Enterprise lending and underwriting console.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/pages/auth.css">
+</head>
+<body data-auth="guest">
+  <div class="auth-page">
+
+    <!-- ================= Brand aside ================= -->
+    <aside class="auth-aside">
+      <div>
+        <div class="auth-logo-card">
+          <img src="assets/logo/logo.png" alt="LendFlow - Loans Made Simple">
+        </div>
+      </div>
+
+      <div>
+        <h1 class="auth-headline">The lending cockpit for modern credit teams.</h1>
+        <p class="auth-lede">Origination, underwriting, co-lending and portfolio operations for retail, MSME and secured lending - in one workspace.</p>
+        <div class="auth-points" style="margin-top:34px">
+          <div class="auth-point">
+            <span class="auth-point-icon"><i class="icon" data-icon="layout-dashboard"></i></span>
+            <div><b>Portfolio command</b><span>Disbursements, collections and NPA health at a glance.</span></div>
+          </div>
+          <div class="auth-point">
+            <span class="auth-point-icon"><i class="icon" data-icon="clipboard-check"></i></span>
+            <div><b>Underwriting workflows</b><span>BRE triage, CAM drafts, approval matrices and sanctions.</span></div>
+          </div>
+          <div class="auth-point">
+            <span class="auth-point-icon"><i class="icon" data-icon="handshake"></i></span>
+            <div><b>Co-lending ready</b><span>Syndication across 14 institutional partner banks.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-aside-foot">© 2026 LendFlow Enterprise · Mumbai HQ · RBI-regulated workflows</div>
+    </aside>
+
+    <!-- ================= Form ================= -->
+    <main class="auth-main">
+      <div class="auth-card">
+        <span class="auth-eyebrow">Welcome back</span>
+        <h2 class="auth-title">Sign in to your workspace</h2>
+        <p class="auth-sub">Use your work email to access the LendFlow console.</p>
+
+        <form data-auth-form="login" novalidate>
+          <div class="field-group">
+            <label class="field-label" for="login-email">Work email</label>
+            <div class="input">
+              <i class="icon" data-icon="mail"></i>
+              <input id="login-email" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label" for="login-password">Password <a href="#">Forgot password?</a></label>
+            <div class="input">
+              <i class="icon" data-icon="lock"></i>
+              <input id="login-password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+              <button class="pw-toggle" type="button" data-pw-toggle aria-label="Show password"><i class="icon" data-icon="eye"></i></button>
+            </div>
+          </div>
+
+          <div class="auth-row">
+            <label class="checkbox-label"><input type="checkbox" name="remember" checked> Keep me signed in</label>
+          </div>
+
+          <div class="auth-alert" data-auth-error role="alert">
+            <i class="icon" data-icon="circle-alert"></i>
+            <span>Something went wrong.</span>
+          </div>
+
+          <button class="btn btn-primary auth-submit" type="submit">Sign in to LendFlow <i class="icon" data-icon="arrow-right"></i></button>
+        </form>
+
+        <div class="auth-divider">or continue with</div>
+        <div class="sso-row">
+          <button class="sso-btn" type="button"><i class="icon" data-icon="mail"></i>Google Workspace</button>
+          <button class="sso-btn" type="button"><i class="icon" data-icon="building-2"></i>Microsoft Entra</button>
+        </div>
+
+        <div class="auth-hint">
+          <i class="icon" data-icon="info"></i>
+          <span>Demo workspace: sign in with <code>blessing@lendflow.in</code> and any password of 6+ characters.</span>
+        </div>
+
+        <p class="auth-foot">New to LendFlow? <a href="signup.html">Create an account</a></p>
+        <p class="auth-legal">Protected by enterprise SSO &amp; MFA. Access is logged in the audit trail.</p>
+        <p class="auth-credit">Property of <a href="https://manavportfolio.in" target="_blank" rel="noopener">manavportfolio.in</a> · <a href="license.html">License</a> · <a href="terms.html">Terms</a></p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/forms.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/pages/auth.js"></script>
+</body>
+</html>

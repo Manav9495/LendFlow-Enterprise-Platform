@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lender Matching · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow lender matching - route applications to the best-fit institutional lender.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Lender Matching · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow lender matching - route applications to the best-fit institutional lender.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="lender-matching" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Underwriting &amp; Risk</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="handshake"></i>Lender Matching</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Lender Matching</h1>
+              <p class="hero-sub">Route each application to the best-fit institutional lender across 14 partner banks by product, ticket and risk profile.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="filter"></i>Matching Rules</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="zap"></i>Auto-Match Queue</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Matched Offers (MTD)</span><span class="kpi-icon violet"><i class="icon" data-icon="handshake"></i></span></div>
+            <div class="kpi-value num">3,120</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+9.6% MoM</span></div>
+              <div class="kpi-meta"><span>98 offers waiting desk review</span></div>
+            </div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Offers / Application</span><span class="kpi-icon violet"><i class="icon" data-icon="layers"></i></span></div>
+            <div class="kpi-value num">4.2</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Across MSME, LAP &amp; personal</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Match Rate</span><span class="kpi-icon green"><i class="icon" data-icon="circle-check"></i></span></div>
+            <div class="kpi-value num">87.4%</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+2.2% vs last month</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Match TAT</span><span class="kpi-icon dark"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">11 <small>Mins</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Within 30 min SLA</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Lender Offer Desk</h2>
+              <span class="chip chip-violet">14 partners</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Offers</button>
+              <button class="queue-tab" type="button" data-tab>Matched</button>
+              <button class="queue-tab" type="button" data-tab>Declined</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search lender, product or application ID..." aria-label="Search lender offers"></label>
+            <button class="select" type="button">Product: All Types <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Risk Tier: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Lender</th><th>Product Fit</th><th>Ticket Range</th><th>Match Score</th><th>Turnaround</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="cell-main">State Bank of India</div><div class="cell-sub">Co-lending · 80:20</div></td>
+                  <td>MSME Working Capital</td>
+                  <td class="num">₹25 L – ₹5 Cr</td>
+                  <td><span class="score score-good">96% fit</span></td>
+                  <td>14 min</td>
+                  <td><span class="status status-green"><span class="dot"></span>Offer received</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">HDFC Bank</div><div class="cell-sub">Co-lending · 70:30</div></td>
+                  <td>Loan Against Property</td>
+                  <td class="num">₹10 L – ₹8 Cr</td>
+                  <td><span class="score score-good">93% fit</span></td>
+                  <td>9 min</td>
+                  <td><span class="status status-violet"><span class="dot"></span>Matched</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">Bajaj Finserv</div><div class="cell-sub">Direct assignment</div></td>
+                  <td>Personal Flexi</td>
+                  <td class="num">₹50 K – ₹25 L</td>
+                  <td><span class="score score-good">90% fit</span></td>
+                  <td>6 min</td>
+                  <td><span class="status status-violet"><span class="dot"></span>Matched</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">Tata Capital</div><div class="cell-sub">Co-lending · 75:25</div></td>
+                  <td>Machinery &amp; CapEx</td>
+                  <td class="num">₹15 L – ₹2 Cr</td>
+                  <td><span class="score score-mid">88% fit</span></td>
+                  <td>21 min</td>
+                  <td><span class="status status-green"><span class="dot"></span>Offer received</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">ICICI Bank</div><div class="cell-sub">Direct book</div></td>
+                  <td>Working Capital</td>
+                  <td class="num">₹20 L – ₹3 Cr</td>
+                  <td><span class="score score-mid">84% fit</span></td>
+                  <td>18 min</td>
+                  <td><span class="status status-red"><span class="dot"></span>Declined</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 5 of 98 offers across 14 institutional partners</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

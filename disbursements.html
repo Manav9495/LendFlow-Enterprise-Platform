@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Disbursements · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow disbursement batches - escrow payouts, RTGS/NEFT modes and settlement status.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Disbursements · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow disbursement batches - escrow payouts, RTGS/NEFT modes and settlement status.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="disbursements" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Portfolio &amp; Ops</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="banknote"></i>Disbursements</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Disbursement Escrow &amp; Payouts</h1>
+              <p class="hero-sub">Batch payouts to borrower accounts with maker-checker release, penny-drop verification and partner-bank settlement.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="download"></i>Bank File</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="plus"></i>New Batch</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Disbursed (MTD)</span><span class="kpi-icon green"><i class="icon" data-icon="banknote"></i></span></div>
+            <div class="kpi-value num">₹128.40 Cr</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+14.2% MoM</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Pending Batches</span><span class="kpi-icon violet"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">38</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Awaiting checker release</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Failed Payouts</span><span class="kpi-icon red"><i class="icon" data-icon="circle-x"></i></span></div>
+            <div class="kpi-value num">2</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="chip chip-red">IFSC mismatch</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Settlement TAT</span><span class="kpi-icon dark"><i class="icon" data-icon="zap"></i></span></div>
+            <div class="kpi-value num">2.6 <small>Hrs</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>RTGS window dependent</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Disbursement Batches</h2>
+              <span class="chip chip-violet">38 pending</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Batches</button>
+              <button class="queue-tab" type="button" data-tab>Pending Release</button>
+              <button class="queue-tab" type="button" data-tab>Failed</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search batch, loan ID or beneficiary..." aria-label="Search disbursement batches"></label>
+            <button class="select" type="button">Bank: All <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Mode: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Batch</th><th>Loans</th><th>Beneficiary Bank</th><th>Amount</th><th>Mode</th><th>Value Date</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="cell-id">DB-2025-0814</span><div class="cell-sub">Maker: Sunil G.</div></td>
+                  <td class="num">14 loans</td>
+                  <td>HDFC Bank • ****4118</td>
+                  <td class="cell-strong num">₹6,42,00,000</td>
+                  <td><span class="chip chip-gray">RTGS</span></td>
+                  <td>Today, 11:00 AM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Settled</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">DB-2025-0813</span><div class="cell-sub">Maker: Blessing B.</div></td>
+                  <td class="num">9 loans</td>
+                  <td>ICICI Bank • ****9021</td>
+                  <td class="cell-strong num">₹3,15,00,000</td>
+                  <td><span class="chip chip-gray">NEFT</span></td>
+                  <td>Today, 10:30 AM</td>
+                  <td><span class="status status-violet"><span class="dot"></span>Pending release</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">DB-2025-0812</span><div class="cell-sub">Maker: Rohan V.</div></td>
+                  <td class="num">21 loans</td>
+                  <td>Axis Bank • ****1104</td>
+                  <td class="cell-strong num">₹8,40,00,000</td>
+                  <td><span class="chip chip-gray">RTGS</span></td>
+                  <td>Today, 09:15 AM</td>
+                  <td><span class="status status-violet"><span class="dot"></span>Pending release</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">DB-2025-0811</span><div class="cell-sub">Maker: Sunil G.</div></td>
+                  <td class="num">3 loans</td>
+                  <td>SBI • ****7782</td>
+                  <td class="cell-strong num">₹82,00,000</td>
+                  <td><span class="chip chip-gray">IMPS</span></td>
+                  <td>Yesterday, 04:10 PM</td>
+                  <td><span class="status status-red"><span class="dot"></span>Failed • IFSC</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 4 of 38 pending batches</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

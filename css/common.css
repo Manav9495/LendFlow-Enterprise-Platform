@@ -1,0 +1,255 @@
+/* ============================================================
+   LendFlow Enterprise Platform
+   common.css - design tokens, reset, base typography, layout
+   ============================================================ */
+
+/* ---------- Type ---------- */
+
+@font-face {
+  font-family: "Inter";
+  src: url("../assets/fonts/inter-latin.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Brand */
+  --brand-900: #360a72;
+  --brand-800: #45109b;
+  --brand-700: #5514ba;
+  --brand-600: #6420d6;
+  --brand-500: #7635e8;
+  --brand-400: #9661f0;
+  --brand-300: #b995f6;
+  --brand-200: #d6c4fa;
+  --brand-100: #e9e1fc;
+  --brand-50:  #f4f0fe;
+
+  /* Ink */
+  --ink-900: #101132;
+  --ink-800: #1d1f45;
+  --ink-700: #344054;
+  --ink-600: #475467;
+  --ink-500: #667085;
+  --ink-400: #98a2b3;
+  --ink-300: #c6cbd6;
+
+  /* Surfaces */
+  --surface: #ffffff;
+  --surface-soft: #faf9fd;
+  --canvas: #f7f5fb;
+  --line: #ece9f4;
+  --line-strong: #ddd7ea;
+
+  /* Semantic */
+  --green-700: #05603a;
+  --green-600: #079455;
+  --green-500: #17b26a;
+  --green-100: #d3f8df;
+  --green-50: #ecfdf3;
+
+  --amber-700: #b54708;
+  --amber-600: #dc6803;
+  --amber-100: #fef0c7;
+  --amber-50: #fffaeb;
+
+  --red-700: #b42318;
+  --red-600: #d92d20;
+  --red-100: #fee4e2;
+  --red-50: #fef3f2;
+
+  /* Type */
+  --font: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+
+  /* Radius & shadow */
+  --r-xl: 20px;
+  --r-lg: 16px;
+  --r-md: 12px;
+  --r-sm: 9px;
+  --r-xs: 6px;
+  --shadow-card: 0 1px 2px rgba(16, 17, 50, 0.04), 0 2px 6px rgba(16, 17, 50, 0.04);
+  --shadow-pop: 0 12px 32px rgba(16, 17, 50, 0.14);
+  --shadow-hero: 0 10px 24px rgba(85, 20, 186, 0.18);
+
+  /* Layout */
+  --sidebar-w: 268px;
+  --topbar-h: 64px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink-900);
+  background: var(--canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+svg {
+  display: block;
+  flex: none;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+/* ---------- Utilities ---------- */
+
+.num,
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.row-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.grow {
+  flex: 1;
+  min-width: 0;
+}
+
+.muted {
+  color: var(--ink-500);
+}
+
+.small {
+  font-size: 12px;
+}
+
+.tiny {
+  font-size: 11px;
+}
+
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.icon {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+}
+
+.icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ---------- App shell ---------- */
+
+.app {
+  display: grid;
+  grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+  min-height: 100vh;
+}
+
+.app-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.page {
+  padding: 18px 22px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  flex: 1;
+}
+
+/* ---------- Scrollbars ---------- */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d8d2e6;
+  border-radius: 8px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1080px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+}

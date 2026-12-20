@@ -1,0 +1,370 @@
+/* ============================================================
+   Charts: grouped bar chart, donut, funnel & distribution bars
+   ============================================================ */
+
+/* ---------- Grouped bar chart ---------- */
+
+.bar-chart {
+  display: flex;
+  gap: 14px;
+  padding-top: 6px;
+}
+
+.bar-axis {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  font-size: 9.5px;
+  color: var(--ink-400);
+  padding-bottom: 22px;
+  text-align: right;
+  min-width: 38px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-plot {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 8px;
+  height: 218px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+}
+
+.bar-plot::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 22px;
+  background-image: linear-gradient(to top, var(--line) 1px, transparent 1px);
+  background-size: 100% 25%;
+  opacity: 0.55;
+  pointer-events: none;
+}
+
+.bar-group {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  height: 100%;
+  position: relative;
+}
+
+.bar {
+  width: 12px;
+  max-width: 16px;
+  border-radius: 4px 4px 0 0;
+  transition: filter 0.15s ease;
+}
+
+.bar:hover {
+  filter: brightness(1.08);
+}
+
+.bar-primary {
+  background: linear-gradient(180deg, var(--brand-500), var(--brand-700));
+}
+
+.bar-soft {
+  background: linear-gradient(180deg, #ded3f8, #ccc0ee);
+}
+
+.bar-label {
+  position: absolute;
+  bottom: -20px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 9.5px;
+  color: var(--ink-500);
+  font-weight: 500;
+}
+
+/* ---------- Donut ---------- */
+
+.donut-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 18px 0 22px;
+}
+
+.donut {
+  width: 178px;
+  height: 178px;
+  border-radius: 50%;
+  position: relative;
+  background: conic-gradient(
+    var(--brand-800) 0 42%,
+    var(--brand-500) 42% 70%,
+    var(--brand-300) 70% 88%,
+    var(--brand-200) 88% 100%
+  );
+}
+
+.donut::before {
+  content: "";
+  position: absolute;
+  inset: 26px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px rgba(236, 233, 244, 0.6);
+}
+
+.donut-center {
+  position: absolute;
+  inset: 26px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  z-index: 1;
+}
+
+.donut-center .donut-label {
+  font-size: 8.5px;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: var(--ink-400);
+}
+
+.donut-center .donut-value {
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.donut-center .donut-delta {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--green-600);
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.donut-center .donut-delta .icon {
+  width: 10px;
+  height: 10px;
+}
+
+.dist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 0 18px 18px;
+}
+
+.dist-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  color: var(--ink-700);
+}
+
+.dist-row .legend-dot {
+  width: 9px;
+  height: 9px;
+}
+
+.dist-row .dist-name {
+  font-weight: 500;
+}
+
+.dist-row .dist-value {
+  margin-left: auto;
+  color: var(--ink-900);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.dist-row .dist-pct {
+  color: var(--ink-500);
+  font-weight: 600;
+  min-width: 34px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Channel share bar ---------- */
+
+.share-bar {
+  height: 10px;
+  border-radius: 99px;
+  overflow: hidden;
+  display: flex;
+  background: #f1edfa;
+}
+
+.share-bar > span {
+  height: 100%;
+}
+
+.share-legend {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: var(--ink-600);
+  margin-top: 8px;
+}
+
+.share-legend b {
+  color: var(--ink-900);
+  font-weight: 600;
+}
+
+/* ---------- Channel rows ---------- */
+
+.channel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-top: 16px;
+}
+
+.channel-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 12px;
+  align-items: center;
+}
+
+.channel-name {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-800);
+  min-width: 0;
+}
+
+.channel-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  flex: none;
+}
+
+.channel-tier {
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--ink-500);
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  padding: 0 5px;
+  white-space: nowrap;
+}
+
+.channel-metrics {
+  font-size: 11px;
+  color: var(--ink-500);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.channel-metrics b {
+  color: var(--ink-900);
+  font-weight: 700;
+}
+
+.channel-track {
+  grid-column: 1 / -1;
+  height: 5px;
+  border-radius: 99px;
+  background: #f1edfa;
+  overflow: hidden;
+}
+
+.channel-track > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
+/* ---------- Funnel ---------- */
+
+.funnel {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.funnel-step {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface-soft);
+}
+
+.funnel-step.is-highlight {
+  background: var(--brand-50);
+  border-color: var(--brand-200);
+}
+
+.funnel-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--brand-600);
+  color: #fff;
+  font-size: 10.5px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex: none;
+}
+
+.funnel-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.funnel-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-900);
+}
+
+.funnel-sub {
+  font-size: 10.5px;
+  color: var(--ink-500);
+  margin-top: 1px;
+}
+
+.funnel-sub.is-red {
+  color: var(--red-700);
+  font-weight: 600;
+}
+
+.funnel-val {
+  text-align: right;
+  flex: none;
+}
+
+.funnel-val b {
+  display: block;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--ink-900);
+  font-variant-numeric: tabular-nums;
+}
+
+.funnel-val span {
+  font-size: 9.5px;
+  color: var(--ink-500);
+  font-weight: 600;
+}

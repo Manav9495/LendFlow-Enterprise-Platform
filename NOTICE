@@ -1,0 +1,31 @@
+LendFlow Enterprise Platform
+NOTICE · Property of manavportfolio.in
+Copyright © 2026 Manav Tyagi
+
+This product is the property of manavportfolio.in.
+Contact: contact@manavportfolio.in · https://manavportfolio.in
+
+OWNERSHIP CONTEXT
+
+LendFlow Enterprise Platform is a home-grown, re-imagined visual example created
+independently from scratch. It is a ground-up recreation of the fintech product
+areas and workflows the author worked on at BharatEarns (9 months, intern to
+full-time) - loan origination, BRE lead triage, underwriting, multi-product CRM,
+unified KYC, API telemetry and JSON-schema form builders.
+
+It covers only the areas the author personally worked on. Every screen is
+designed and rebuilt from the ground up with newer UX craft - never copied. It
+contains no proprietary BharatEarns UI, internal code or company assets, and is
+not affiliated with, endorsed by or sponsored by BharatEarns or any lender named
+in the interface. All borrower names, entities, PANs, amounts and IDs are
+fictional and illustrative.
+
+THIRD-PARTY NOTICES
+
+- Lucide icons - ISC License - https://lucide.dev
+- Inter typeface - SIL Open Font License 1.1 - https://rsms.me/inter
+- Skills mirrored in skills/ (sourced from 21st.dev, OpenSEO and the
+  Manav-Design-Rull-Book registry) retain their own upstream licenses; each
+  skill folder documents its source and license.
+
+The LendFlow name and interface are used here for portfolio demonstration only.

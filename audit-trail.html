@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit Trail · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow audit trail - every action, actor and entity change across the console.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Audit Trail · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow audit trail - every action, actor and entity change across the console.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="audit-trail" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="history"></i>Audit Trail</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Audit Trail</h1>
+              <p class="hero-sub">Immutable log of every action across the console - who changed what, when, from where.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="download"></i>Export Log</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="filter"></i>Saved Filters</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Events (24h)</span><span class="kpi-icon violet"><i class="icon" data-icon="history"></i></span></div>
+            <div class="kpi-value num">4,218</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Across 37 active users</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Active Users</span><span class="kpi-icon green"><i class="icon" data-icon="users"></i></span></div>
+            <div class="kpi-value num">37</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>6 desks · 3 admin roles</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Security Alerts</span><span class="kpi-icon red"><i class="icon" data-icon="alert-triangle"></i></span></div>
+            <div class="kpi-value num">3</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>All acknowledged</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Retention</span><span class="kpi-icon dark"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">400 <small>days</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>RBI-aligned log retention</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Event Log</h2>
+              <span class="chip chip-violet">Live stream</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Events</button>
+              <button class="queue-tab" type="button" data-tab>Approvals</button>
+              <button class="queue-tab" type="button" data-tab>Logins</button>
+              <button class="queue-tab" type="button" data-tab>Config</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search actor, entity or action..." aria-label="Search audit events"></label>
+            <button class="select" type="button">Actor: All <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Entity: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Time</th><th>Actor</th><th>Action</th><th>Entity</th><th>IP Address</th><th>Result</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="num">Today, 12:10 PM</td>
+                  <td>Rohan Verma</td>
+                  <td>Published rulecard MSME-01 v4.2</td>
+                  <td><span class="cell-id">RC-MSME-01</span></td>
+                  <td class="num">10.24.8.112</td>
+                  <td><span class="status status-green"><span class="dot"></span>Success</span></td>
+                </tr>
+                <tr>
+                  <td class="num">Today, 11:42 AM</td>
+                  <td>Blessing Bella</td>
+                  <td>Released disbursement batch DB-2025-0813</td>
+                  <td><span class="cell-id">DB-2025-0813</span></td>
+                  <td class="num">10.24.8.104</td>
+                  <td><span class="status status-green"><span class="dot"></span>Success</span></td>
+                </tr>
+                <tr>
+                  <td class="num">Today, 11:20 AM</td>
+                  <td>Ananya Pathak</td>
+                  <td>Issued sanction letter</td>
+                  <td><span class="cell-id">APP-2024-8835</span></td>
+                  <td class="num">10.24.9.021</td>
+                  <td><span class="status status-green"><span class="dot"></span>Success</span></td>
+                </tr>
+                <tr>
+                  <td class="num">Today, 10:58 AM</td>
+                  <td>Sunil Gavaskar</td>
+                  <td>Requested bank statements</td>
+                  <td><span class="cell-id">APP-2024-8817</span></td>
+                  <td class="num">10.24.9.044</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Pending</span></td>
+                </tr>
+                <tr>
+                  <td class="num">Today, 10:31 AM</td>
+                  <td>Unknown</td>
+                  <td>Failed login attempt (3/3)</td>
+                  <td><span class="cell-id">AUTH</span></td>
+                  <td class="num">182.68.44.10</td>
+                  <td><span class="status status-red"><span class="dot"></span>Blocked</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 5 of 4,218 events · immutable log</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <span class="page-ellipsis">…</span>
+              <button class="page-btn" type="button">844</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

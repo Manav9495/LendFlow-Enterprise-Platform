@@ -1,0 +1,609 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Application · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow guided 8-step loan application wizard.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="New Application · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow guided 8-step loan application wizard.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/pages/application.css">
+</head>
+<body data-page="application" data-auth="required">
+  <div class="wizard-shell">
+
+    <!-- ================= Wizard rail ================= -->
+    <aside class="wizard-rail">
+      <a class="brand" href="index.html" aria-label="LendFlow home">
+        <img class="brand-logo" src="assets/logo/logo.png" alt="LendFlow - Loans Made Simple">
+      </a>
+
+      <div class="rail-top">
+        <a class="rail-back" href="index.html" aria-label="Back to dashboard"><i class="icon" data-icon="arrow-left"></i></a>
+        <span class="rail-flow">Application Flow</span>
+      </div>
+
+      <div class="rail-progress">
+        <div class="rail-progress-row">
+          <span class="rail-progress-label">Overall Progress</span>
+          <span class="chip chip-violet" data-progress-chip>Step 1 of 8</span>
+        </div>
+        <div class="rail-eta"><i class="icon" data-icon="clock"></i>Est. completion: 8-10 mins</div>
+      </div>
+
+      <div class="wizard-steps">
+        <button class="wizard-step is-active" type="button" data-step="1">
+          <span class="step-num">01</span>
+          <span class="step-body"><span class="step-title">Loan Selection</span><span class="step-sub">Choose scheme &amp; tenure</span></span>
+          <span class="step-flag">ACTIVE</span>
+        </button>
+        <button class="wizard-step" type="button" data-step="2">
+          <span class="step-num">02</span>
+          <span class="step-body"><span class="step-title">Loan Requirements</span><span class="step-sub">Amount, tenure &amp; end use</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="3">
+          <span class="step-num">03</span>
+          <span class="step-body"><span class="step-title">Personal Details</span><span class="step-sub">Applicant KYC &amp; identity</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="4">
+          <span class="step-num">04</span>
+          <span class="step-body"><span class="step-title">Address &amp; Contact</span><span class="step-sub">Registered office &amp; ops unit</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="5">
+          <span class="step-num">05</span>
+          <span class="step-body"><span class="step-title">Employment Details</span><span class="step-sub">Enterprise constitution &amp; role</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="6">
+          <span class="step-num">06</span>
+          <span class="step-body"><span class="step-title">Financial Profile</span><span class="step-sub">Banking &amp; GST returns</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="7">
+          <span class="step-num">07</span>
+          <span class="step-body"><span class="step-title">Documents Vault</span><span class="step-sub">Digital upload &amp; verification</span></span>
+        </button>
+        <button class="wizard-step" type="button" data-step="8">
+          <span class="step-num">08</span>
+          <span class="step-body"><span class="step-title">Review &amp; Submit</span><span class="step-sub">Aadhaar e-Sign &amp; sanction</span></span>
+        </button>
+      </div>
+
+      <div class="autosave">
+        <span class="autosave-icon"><i class="icon" data-icon="circle-check"></i></span>
+        <div>
+          <div class="autosave-title">Auto-Save Active</div>
+          <div class="autosave-sub">Draft secured via SSL</div>
+        </div>
+        <i class="icon icon-lock" data-icon="lock"></i>
+      </div>
+    </aside>
+
+    <!-- ================= Main column ================= -->
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="wizard-content">
+
+        <!-- ============ STEP 1: Loan selection ============ -->
+        <section class="wizard-panel" data-step-panel="1">
+          <section class="hero hero-compact">
+            <h1 class="hero-title">Choose Your Loan Product</h1>
+            <p class="hero-sub" style="max-width:980px">Select from our tailored credit schemes. Each product dynamically adapts subsequent underwriting criteria, documentary requirements, and risk-indexed pricing bands.</p>
+          </section>
+
+          <section class="product-strip" aria-label="Loan products">
+            <button class="product-card is-selected" type="button" aria-pressed="true">
+              <div class="product-card-top"><span class="product-icon"><i class="icon" data-icon="briefcase-business"></i></span></div>
+              <div class="product-name">Business Loan</div>
+              <div class="product-badges"><span class="chip chip-green"><span class="dot dot-green"></span>Active</span><span class="tiny" style="color:var(--brand-700);font-weight:600">CGTMSE</span></div>
+              <p class="product-desc">MSME growth capital &amp; GST invoic...</p>
+              <div class="product-foot"><span>Up to <b>₹5 Cr</b></span><span class="rate-pill">11.25% p.a.</span></div>
+            </button>
+
+            <button class="product-card" type="button" aria-pressed="false">
+              <div class="product-card-top"><span class="product-icon"><i class="icon" data-icon="user-round"></i></span><i class="icon chev" data-icon="chevron-right"></i></div>
+              <div class="product-name">Personal Loan</div>
+              <div class="product-badges"><span class="tiny" style="color:var(--ink-500);font-weight:600">Retail Unsecured</span></div>
+              <p class="product-desc">Instant line with paperless Aadhaar e-KYC</p>
+              <div class="product-foot"><span>Up to <b>₹25 L</b></span><span class="rate-pill">10.75% p.a.</span></div>
+            </button>
+
+            <button class="product-card" type="button" aria-pressed="false">
+              <div class="product-card-top"><span class="product-icon"><i class="icon" data-icon="house"></i></span><i class="icon chev" data-icon="chevron-right"></i></div>
+              <div class="product-name">Home Loan</div>
+              <div class="product-badges"><span class="tiny" style="color:var(--ink-500);font-weight:600">Secured Retail</span></div>
+              <p class="product-desc">Residential acquisition &amp; construction funding</p>
+              <div class="product-foot"><span>Up to <b>₹10 Cr</b></span><span class="rate-pill">8.50% p.a.</span></div>
+            </button>
+
+            <button class="product-card" type="button" aria-pressed="false">
+              <div class="product-card-top"><span class="product-icon"><i class="icon" data-icon="car"></i></span><i class="icon chev" data-icon="chevron-right"></i></div>
+              <div class="product-name">Vehicle Loan</div>
+              <div class="product-badges"><span class="tiny" style="color:var(--ink-500);font-weight:600">Asset Hypothetication</span></div>
+              <p class="product-desc">Commercial fleets and passenger EVs</p>
+              <div class="product-foot"><span>Up to <b>₹1 Cr</b></span><span class="rate-pill">8.90% p.a.</span></div>
+            </button>
+
+            <button class="product-card" type="button" aria-pressed="false">
+              <div class="product-card-top"><span class="product-icon"><i class="icon" data-icon="graduation-cap"></i></span><i class="icon chev" data-icon="chevron-right"></i></div>
+              <div class="product-name">Education Loan</div>
+              <div class="product-badges"><span class="tiny" style="color:var(--ink-500);font-weight:600">Premier Tier</span></div>
+              <p class="product-desc">Premier institutions &amp; overseas programs</p>
+              <div class="product-foot"><span>Up to <b>₹1.5 Cr</b></span><span class="rate-pill">9.25% p.a.</span></div>
+            </button>
+          </section>
+
+          <section class="priority-banner">
+            <div>
+              <div class="priority-badges">
+                <span class="chip">Priority Scheme</span>
+                <span class="chip"><span class="dot dot-green"></span>CGTMSE Backed</span>
+              </div>
+              <h2 class="priority-title">Business Growth &amp; MSME Credit</h2>
+              <p class="priority-desc">Fast-track collateral-free capital tailored for Indian enterprises, powered by automated GST scraping and instant bank verification.</p>
+              <div class="priority-checks">
+                <span><i class="icon" data-icon="check"></i>Zero Collateral up to ₹2 Cr</span>
+                <span><i class="icon" data-icon="check"></i>24-48 Hr Fast Disbursal</span>
+              </div>
+            </div>
+            <div class="priority-visual" role="img" aria-label="Verified MSME scheme illustration">
+              <span class="priority-visual-label"><i class="icon" data-icon="circle-check"></i>Verified MSME Scheme</span>
+            </div>
+          </section>
+
+          <div class="section-label">
+            <span>Core Scheme Parameters</span>
+            <span class="chip chip-green"><span class="dot dot-green"></span>Instant Pre-Approval Active</span>
+          </div>
+
+          <section class="params-grid" aria-label="Scheme parameters">
+            <div class="param-card"><div class="param-label">Max Ticket Size</div><div class="param-big is-violet">₹5.00 Cr</div><div class="param-note">Revolving or term facility</div></div>
+            <div class="param-card"><div class="param-label">Interest Band</div><div class="param-big">11.25% <small>p.a.</small></div><div class="param-note">Spread over Repo +4.75%</div></div>
+            <div class="param-card"><div class="param-label">Tenure Range</div><div class="param-big">12 – 60 <small>Mo</small></div><div class="param-note">Up to 6 mo moratorium</div></div>
+            <div class="param-card"><div class="param-label">Disbursement SLA</div><div class="param-big" style="color:var(--green-700)">24-48 Hrs</div><div class="param-note">Direct escrow transfer</div></div>
+          </section>
+
+          <section class="feature-grid" aria-label="Scheme features">
+            <div class="feature-card"><span class="feature-icon"><i class="icon" data-icon="file-text"></i></span><div><div class="feature-title">Automated GST Intake</div><div class="feature-sub">Instant 12-mo GSTR-3B scoring</div></div></div>
+            <div class="feature-card"><span class="feature-icon"><i class="icon" data-icon="shield-check"></i></span><div><div class="feature-title">CGTMSE Trust Backed</div><div class="feature-sub">Govt cover up to ₹200 Lakhs</div></div></div>
+            <div class="feature-card"><span class="feature-icon"><i class="icon" data-icon="banknote"></i></span><div><div class="feature-title">Direct Escrow Payout</div><div class="feature-sub">Fast RTGS to operative current A/C</div></div></div>
+          </section>
+
+          <section class="detail-grid">
+            <article class="detail-card">
+              <div class="detail-head">
+                <span class="detail-title"><i class="icon" data-icon="user-round"></i>Borrower Eligibility Criteria</span>
+                <span class="chip chip-green">Verified Eligible</span>
+              </div>
+              <div class="check-rows">
+                <div class="check-row"><i class="icon" data-icon="check"></i>Minimum 3+ years operational track record with positive net worth</div>
+                <div class="check-row"><i class="icon" data-icon="check"></i>Annual turnover ₹1.50 Cr+ with regular GST filings</div>
+                <div class="check-row"><i class="icon" data-icon="check"></i>CIBIL score ≥ 700 with clean promoter KYC status</div>
+              </div>
+            </article>
+
+            <article class="detail-card">
+              <div class="detail-head">
+                <span class="detail-title"><i class="icon" data-icon="clipboard-check"></i>Express Document Checklist</span>
+                <span class="tiny" style="color:var(--brand-700);font-weight:700">100% Digital Upload</span>
+              </div>
+              <div class="check-rows">
+                <div class="check-row"><i class="icon" data-icon="check"></i>Entity PAN &amp; Certificate of Incorporation / Partnership Deed</div>
+                <div class="check-row"><i class="icon" data-icon="check"></i>Last 2 Years Audited Financials with Tax Audit Report</div>
+                <div class="check-row"><i class="icon" data-icon="check"></i>12 Months Bank Statements (Instant AA or PDF fetch)</div>
+              </div>
+            </article>
+          </section>
+
+          <div class="benchmark-strip">
+            <span class="legend-item">
+              <span class="legend-dot" style="background:var(--brand-600)"></span>
+              Comparative Benchmark: <b>&nbsp;Business Loan (11.25%)</b>&nbsp;vs Personal Loan (10.75%) vs LAP (9.25%)
+            </span>
+            <span class="row" style="gap:10px">
+              <span>Effective APR: <b>12.18%</b></span>
+              <span class="chip chip-green">Transparent Fee</span>
+            </span>
+          </div>
+
+          <footer class="wizard-foot">
+            <div class="wizard-foot-note">
+              <span class="wizard-foot-check"><i class="icon" data-icon="check"></i></span>
+              <div>
+                <div class="wizard-foot-title">Ready to configure Loan Requirements</div>
+                <div class="wizard-foot-sub">Next step: Customized ticket size, tenure &amp; EMI simulation</div>
+              </div>
+            </div>
+            <div class="wizard-foot-actions">
+              <button class="btn btn-outline" type="button"><i class="icon" data-icon="download"></i>Download Product Sheet</button>
+              <button class="btn btn-primary" type="button" data-go="2">Select Scheme &amp; Proceed to Loan Requirements <i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </footer>
+        </section>
+
+        <!-- ============ STEP 2: Loan requirements ============ -->
+        <section class="wizard-panel" data-step-panel="2" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Loan Requirements</h2>
+                <p class="card-sub">Customize ticket size, tenure and end use - the EMI preview updates live at 11.25% p.a.</p>
+              </div>
+              <span class="chip chip-violet">Business Loan · SCH-MSME-01</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label class="field-label" for="w-amount">Loan amount (₹)</label>
+                  <div class="input"><i class="icon" data-icon="banknote"></i><input id="w-amount" name="amount" type="number" min="50000" max="50000000" step="10000" value="4500000" required data-emi-amount></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-tenure">Tenure</label>
+                  <div class="input">
+                    <i class="icon" data-icon="calendar"></i>
+                    <select id="w-tenure" name="tenure" data-emi-tenure>
+                      <option value="12">12 months</option>
+                      <option value="24">24 months</option>
+                      <option value="36" selected>36 months</option>
+                      <option value="48">48 months</option>
+                      <option value="60">60 months</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-enduse">End use</label>
+                  <div class="input">
+                    <i class="icon" data-icon="briefcase-business"></i>
+                    <select id="w-enduse" name="endUse">
+                      <option>Working capital</option>
+                      <option>Machinery &amp; equipment</option>
+                      <option>Inventory build-up</option>
+                      <option>Business expansion</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-moratorium">Moratorium</label>
+                  <div class="input">
+                    <i class="icon" data-icon="clock"></i>
+                    <select id="w-moratorium" name="moratorium">
+                      <option value="0">None</option>
+                      <option value="3">3 months</option>
+                      <option value="6" selected>6 months</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="meta-strip" style="margin-top:16px">
+                <span>Monthly EMI: <strong data-emi>₹—</strong></span>
+                <span>Interest @ 11.25% p.a.</span>
+                <span>Total interest: <strong data-interest-total>₹—</strong></span>
+                <span>Processing fee (1%): <strong data-fee>₹—</strong></span>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Personal Details<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 3: Personal details ============ -->
+        <section class="wizard-panel" data-step-panel="3" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Personal Details</h2>
+                <p class="card-sub">Applicant identity and KYC details. PAN is validated against the bureau record.</p>
+              </div>
+              <span class="chip chip-green">eKYC available</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label class="field-label" for="w-name">Full name</label>
+                  <div class="input"><i class="icon" data-icon="user-round"></i><input id="w-name" name="fullName" type="text" placeholder="Ananya Kulkarni" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-dob">Date of birth</label>
+                  <div class="input"><i class="icon" data-icon="calendar"></i><input id="w-dob" name="dob" type="date" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-pan">PAN</label>
+                  <div class="input"><i class="icon" data-icon="badge-check"></i><input id="w-pan" name="pan" type="text" placeholder="AAJFA9102K" pattern="[A-Za-z]{5}[0-9]{4}[A-Za-z]" title="10-character PAN, e.g. AAJFA9102K" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-aadhaar">Aadhaar</label>
+                  <div class="input"><i class="icon" data-icon="shield-check"></i><input id="w-aadhaar" name="aadhaar" type="text" inputmode="numeric" placeholder="XXXX XXXX 4118" pattern="[0-9 ]{12,14}"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-mobile">Mobile</label>
+                  <div class="input"><i class="icon" data-icon="phone"></i><input id="w-mobile" name="mobile" type="tel" placeholder="+91 98220 41182" pattern="[+0-9 ]{10,16}" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-email">Email</label>
+                  <div class="input"><i class="icon" data-icon="mail"></i><input id="w-email" name="email" type="email" placeholder="ananya@apexprecision.in" required></div>
+                </div>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Address<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 4: Address & contact ============ -->
+        <section class="wizard-panel" data-step-panel="4" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Address &amp; Contact</h2>
+                <p class="card-sub">Registered office and operations unit for this application.</p>
+              </div>
+              <span class="chip chip-gray">Geo-tag optional</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid">
+                <div class="field-group field-span">
+                  <label class="field-label" for="w-address">Registered address</label>
+                  <div class="input"><i class="icon" data-icon="map-pin"></i><input id="w-address" name="address" type="text" placeholder="Plot 42, MIDC Industrial Area" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-city">City</label>
+                  <div class="input"><i class="icon" data-icon="building-2"></i><input id="w-city" name="city" type="text" placeholder="Pune" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-state">State</label>
+                  <div class="input">
+                    <i class="icon" data-icon="landmark"></i>
+                    <select id="w-state" name="state">
+                      <option>Maharashtra</option>
+                      <option>Karnataka</option>
+                      <option>Tamil Nadu</option>
+                      <option>Gujarat</option>
+                      <option>Delhi NCR</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-pin">PIN code</label>
+                  <div class="input"><i class="icon" data-icon="map-pin"></i><input id="w-pin" name="pin" type="text" inputmode="numeric" placeholder="411026" pattern="[0-9]{6}" title="6-digit PIN code"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-contact">Contact person</label>
+                  <div class="input"><i class="icon" data-icon="user-round"></i><input id="w-contact" name="contactName" type="text" placeholder="Ananya Kulkarni"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-contact-phone">Contact phone</label>
+                  <div class="input"><i class="icon" data-icon="phone"></i><input id="w-contact-phone" name="contactPhone" type="tel" placeholder="+91 98220 41182"></div>
+                </div>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Employment<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 5: Employment details ============ -->
+        <section class="wizard-panel" data-step-panel="5" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Employment Details</h2>
+                <p class="card-sub">Enterprise constitution, industry and promoter role.</p>
+              </div>
+              <span class="chip chip-violet">MSME</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label class="field-label" for="w-constitution">Constitution</label>
+                  <div class="input">
+                    <i class="icon" data-icon="building-2"></i>
+                    <select id="w-constitution" name="constitution">
+                      <option>Private Limited Company</option>
+                      <option>Limited Liability Partnership</option>
+                      <option>Partnership Firm</option>
+                      <option>Proprietorship</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-industry">Industry</label>
+                  <div class="input">
+                    <i class="icon" data-icon="briefcase-business"></i>
+                    <select id="w-industry" name="industry">
+                      <option>Manufacturing</option>
+                      <option>Trading</option>
+                      <option>Services</option>
+                      <option>Healthcare</option>
+                      <option>Agriculture</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-years">Years in business</label>
+                  <div class="input"><i class="icon" data-icon="clock"></i><input id="w-years" name="years" type="number" min="0" max="80" placeholder="12" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-employees">Employees</label>
+                  <div class="input"><i class="icon" data-icon="users"></i><input id="w-employees" name="employees" type="number" min="1" placeholder="84"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-promoter">Promoter shareholding (%)</label>
+                  <div class="input"><i class="icon" data-icon="percent"></i><input id="w-promoter" name="promoter" type="number" min="0" max="100" placeholder="72"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-role">Applicant role</label>
+                  <div class="input">
+                    <i class="icon" data-icon="user-round"></i>
+                    <select id="w-role" name="role">
+                      <option>Partner / Director</option>
+                      <option>Promoter</option>
+                      <option>Authorized signatory</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Financial Profile<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 6: Financial profile ============ -->
+        <section class="wizard-panel" data-step-panel="6" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Financial Profile</h2>
+                <p class="card-sub">Banking and GST details - pulled automatically when Account Aggregator consent is granted.</p>
+              </div>
+              <span class="chip chip-green"><i class="icon" data-icon="check"></i>AA ready</span>
+            </div>
+            <div class="card-body">
+              <div class="form-grid">
+                <div class="field-group">
+                  <label class="field-label" for="w-bank">Primary bank</label>
+                  <div class="input">
+                    <i class="icon" data-icon="landmark"></i>
+                    <select id="w-bank" name="bank">
+                      <option>HDFC Bank</option>
+                      <option>ICICI Bank</option>
+                      <option>State Bank of India</option>
+                      <option>Axis Bank</option>
+                      <option>Kotak Mahindra Bank</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-gstin">GSTIN</label>
+                  <div class="input"><i class="icon" data-icon="receipt"></i><input id="w-gstin" name="gstin" type="text" placeholder="27AAJFA9102K1Z5" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-turnover">Annual turnover (₹)</label>
+                  <div class="input"><i class="icon" data-icon="chart-line"></i><input id="w-turnover" name="turnover" type="number" min="0" step="100000" value="8200000" required></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-obligations">Existing monthly obligations (₹)</label>
+                  <div class="input"><i class="icon" data-icon="wallet"></i><input id="w-obligations" name="obligations" type="number" min="0" step="1000" placeholder="125000"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-cibil">Self-declared CIBIL</label>
+                  <div class="input"><i class="icon" data-icon="shield-check"></i><input id="w-cibil" name="cibil" type="number" min="300" max="900" placeholder="782"></div>
+                </div>
+                <div class="field-group">
+                  <label class="field-label" for="w-consent">AA consent</label>
+                  <div class="input"><i class="icon" data-icon="lock"></i><input id="w-consent" name="consent" type="text" value="Consent granted · 90 days" readonly></div>
+                </div>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Documents Vault<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 7: Documents vault ============ -->
+        <section class="wizard-panel" data-step-panel="7" hidden>
+          <form class="card" data-step-form>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Documents Vault</h2>
+                <p class="card-sub">Upload the required documents - PDF, JPG or PNG up to 10 MB each. Verification starts automatically.</p>
+              </div>
+              <span class="chip chip-violet">3 required</span>
+            </div>
+            <div class="card-body">
+              <div class="upload-list">
+                <label class="upload-row">
+                  <input type="file" accept=".pdf,.jpg,.jpeg,.png" data-upload>
+                  <span class="upload-icon"><i class="icon" data-icon="file-text"></i></span>
+                  <span><span class="upload-title">Entity PAN &amp; CoI</span><br><span class="upload-sub">PDF, JPG up to 10 MB</span></span>
+                  <span class="chip chip-gray" data-upload-state>Pending</span>
+                </label>
+                <label class="upload-row">
+                  <input type="file" accept=".pdf,.jpg,.jpeg,.png" data-upload>
+                  <span class="upload-icon"><i class="icon" data-icon="receipt"></i></span>
+                  <span><span class="upload-title">GSTR-3B (last 12 months)</span><br><span class="upload-sub">PDF up to 10 MB</span></span>
+                  <span class="chip chip-gray" data-upload-state>Pending</span>
+                </label>
+                <label class="upload-row">
+                  <input type="file" accept=".pdf,.jpg,.jpeg,.png" data-upload>
+                  <span class="upload-icon"><i class="icon" data-icon="banknote"></i></span>
+                  <span><span class="upload-title">Bank statements (12 months)</span><br><span class="upload-sub">PDF or Account Aggregator fetch</span></span>
+                  <span class="chip chip-gray" data-upload-state>Pending</span>
+                </label>
+              </div>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit">Continue to Review<i class="icon" data-icon="arrow-right"></i></button>
+            </div>
+          </form>
+        </section>
+
+        <!-- ============ STEP 8: Review & submit ============ -->
+        <section class="wizard-panel" data-step-panel="8" hidden>
+          <form class="card" data-step-form data-final>
+            <div class="card-head" style="padding-bottom:0">
+              <div>
+                <h2 class="card-title">Review &amp; Submit</h2>
+                <p class="card-sub">Check the summary, accept the declaration and e-sign to submit.</p>
+              </div>
+              <span class="chip chip-green"><i class="icon" data-icon="lock"></i>Aadhaar e-Sign</span>
+            </div>
+            <div class="card-body">
+              <div class="review-grid" data-review></div>
+              <label class="checkbox-label" style="margin-top:16px">
+                <input type="checkbox" required>
+                I confirm the details are accurate and agree to the sanction terms and DPDP data processing policy.
+              </label>
+            </div>
+            <div class="wizard-foot" style="padding:0 18px 18px">
+              <button class="btn btn-outline" type="button" data-back><i class="icon" data-icon="arrow-left"></i>Back</button>
+              <button class="btn btn-primary" type="submit"><i class="icon" data-icon="lock"></i>Submit &amp; e-Sign</button>
+            </div>
+          </form>
+
+          <section class="card success-panel" data-success hidden>
+            <span class="success-check"><i class="icon" data-icon="check"></i></span>
+            <h2 class="success-title">Application submitted</h2>
+            <p class="success-sub">Your application entered the underwriting queue. You will receive the sanction letter and next steps by email.</p>
+            <span class="success-ref" data-ref>APP-2026-0000</span>
+            <div class="wizard-foot-actions" style="margin-top:8px">
+              <a class="btn btn-outline" href="loan-applications.html"><i class="icon" data-icon="file-text"></i>View Applications</a>
+              <a class="btn btn-primary" href="index.html">Back to Overview<i class="icon" data-icon="arrow-right"></i></a>
+            </div>
+          </section>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/forms.js"></script>
+  <script src="js/pages/application.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

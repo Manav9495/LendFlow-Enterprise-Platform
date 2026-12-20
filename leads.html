@@ -1,0 +1,374 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leads · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow leads and borrower intake pipeline across direct web, DSA networks, BC partners and fintech aggregators.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Leads · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow leads and borrower intake pipeline across direct web, DSA networks, BC partners and fintech aggregators.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/components/charts.css">
+  <link rel="stylesheet" href="css/pages/leads.css">
+</head>
+<body data-page="leads" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+
+        <!-- ================= Page hero ================= -->
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Main</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="users"></i>Leads</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Leads &amp; Borrower Intake Pipeline</h1>
+              <p class="hero-sub">Multi-channel origination terminal across Direct Web, DSA / Connector Networks, BC Partners &amp; Fintech Aggregators</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="plus"></i>Add Single Lead</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= KPI strip ================= -->
+        <section class="kpi-grid" aria-label="Lead intake metrics">
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Total Sourced Leads (MTD)</span>
+              <span class="kpi-icon violet"><i class="icon" data-icon="inbox"></i></span>
+            </div>
+            <div class="kpi-value num">14,820</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+18.4% MoM</span>
+              </div>
+              <div class="kpi-meta">
+                <span>Target MTD intake quota: 16,500 leads (89.8% pace)</span>
+                <span class="chip chip-violet">LIVE STREAM</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Pre-Qualification Pass Rate</span>
+              <span class="kpi-icon green"><i class="icon" data-icon="badge-check"></i></span>
+            </div>
+            <div class="kpi-value num">64.2%</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+3.1% vs target benchmark</span>
+              </div>
+              <div class="kpi-meta"><span>Target floor set at <strong>60.0%</strong> via BRE v4</span></div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">De-duplication Knockouts</span>
+              <span class="kpi-icon red"><i class="icon" data-icon="circle-x"></i></span>
+            </div>
+            <div class="kpi-value num">1,248 <small>Dropped</small></div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="chip chip-red"><i class="icon" data-icon="alert-triangle"></i>8.4% knockout collision rate</span>
+              </div>
+              <div class="kpi-meta"><span>PAN/Mobile dupes &amp; CIBIL &lt;600 filter</span></div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Qualified Pipeline Value</span>
+              <span class="kpi-icon violet"><i class="icon" data-icon="banknote"></i></span>
+            </div>
+            <div class="kpi-value num">₹412.80 Cr</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <i class="icon" data-icon="info" style="width:13px;height:13px;color:var(--brand-600)"></i>
+                <span>Avg Ticket: <strong>₹27.8 Lakhs</strong></span>
+              </div>
+              <div class="kpi-meta"><span>Concentrated in MSME &amp; Medical LAP</span></div>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- ================= Channel velocity + funnel ================= -->
+        <section class="leads-grid">
+
+          <article class="card channel-card">
+            <div class="card-head">
+              <div>
+                <h2 class="card-title">Sourcing Channel Velocity</h2>
+                <p class="card-sub">Real-time throughput comparison, ticket distribution and qualification yield</p>
+              </div>
+              <span class="chip chip-gray">Live MTD Sync</span>
+            </div>
+            <div class="card-body" style="padding-bottom:8px">
+              <div class="share-bar" role="img" aria-label="Channel intake share: Web 42%, DSA 38%, API 20%">
+                <span style="width:42%;background:var(--brand-700)"></span>
+                <span style="width:38%;background:var(--brand-400)"></span>
+                <span style="width:20%;background:var(--brand-200)"></span>
+              </div>
+              <div class="share-legend">
+                <span class="legend-item"><span class="legend-dot" style="background:var(--brand-700)"></span>Web <b>42%</b> (6,224)</span>
+                <span class="legend-item"><span class="legend-dot" style="background:var(--brand-400)"></span>DSA <b>38%</b> (5,631)</span>
+                <span class="legend-item"><span class="legend-dot" style="background:var(--brand-200)"></span>API <b>20%</b> (2,965)</span>
+              </div>
+
+              <div class="channel-list">
+                <div class="channel-row">
+                  <div class="channel-name"><span class="channel-swatch" style="background:var(--brand-700)"></span>Direct Selling Agents (DSA Network)<span class="channel-tier">Tier-1</span></div>
+                  <div class="channel-metrics"><b>7,410</b> (₹210.4 Cr • 68% qual)</div>
+                  <div class="channel-track"><span style="width:65%;background:var(--brand-700)"></span></div>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-name"><span class="channel-swatch" style="background:var(--brand-500)"></span>Direct Portal &amp; Embedded SDK<span class="channel-tier">Web</span></div>
+                  <div class="channel-metrics"><b>4,120</b> (₹115.8 Cr • 72% qual)</div>
+                  <div class="channel-track"><span style="width:42%;background:var(--brand-500)"></span></div>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-name"><span class="channel-swatch" style="background:var(--brand-400)"></span>Bank Mitra / BC Partners (Tier 2/3)<span class="channel-tier">Rural</span></div>
+                  <div class="channel-metrics"><b>2,100</b> (₹54.2 Cr • 55% qual)</div>
+                  <div class="channel-track"><span style="width:27%;background:var(--brand-400)"></span></div>
+                </div>
+                <div class="channel-row">
+                  <div class="channel-name"><span class="channel-swatch" style="background:var(--brand-300)"></span>Fintech Aggregators (PaisaBazaar / B)<span class="channel-tier">API</span></div>
+                  <div class="channel-metrics"><b>1,190</b> (₹32.4 Cr • 49% qual)</div>
+                  <div class="channel-track"><span style="width:15%;background:var(--brand-300)"></span></div>
+                </div>
+              </div>
+            </div>
+            <div class="channel-directory">
+              <a class="link" href="#">View Sourcing Partner Directory <i class="icon" data-icon="arrow-right"></i></a>
+            </div>
+          </article>
+
+          <article class="card funnel-card">
+            <div class="card-head">
+              <div>
+                <h2 class="card-title">Automated Triaging Funnel</h2>
+                <p class="card-sub">Instant BRE Stage Progression &amp; Dropoffs</p>
+              </div>
+              <span class="chip chip-solid-green">Automated</span>
+            </div>
+            <div class="funnel-body-wrap">
+              <div class="funnel">
+                <div class="funnel-step">
+                  <span class="funnel-num">1</span>
+                  <div class="funnel-body">
+                    <div class="funnel-title">Raw Ingested Inflow</div>
+                    <div class="funnel-sub">Intake across all connectors &amp; web hooks</div>
+                  </div>
+                  <div class="funnel-val"><b>14,820</b><span>100% Inflow</span></div>
+                </div>
+                <div class="funnel-step">
+                  <span class="funnel-num">2</span>
+                  <div class="funnel-body">
+                    <div class="funnel-title">De-Duplication Pass</div>
+                    <div class="funnel-sub is-red">908 collisions dropped</div>
+                  </div>
+                  <div class="funnel-val"><b>13,912</b><span>93.8% ret</span></div>
+                </div>
+                <div class="funnel-step">
+                  <span class="funnel-num">3</span>
+                  <div class="funnel-body">
+                    <div class="funnel-title">CIBIL Soft-Pull Pass</div>
+                    <div class="funnel-sub">Threshold score ≥ 650 &amp; clean DPD checks</div>
+                  </div>
+                  <div class="funnel-val"><b>11,240</b><span>75.8% pass</span></div>
+                </div>
+                <div class="funnel-step is-highlight">
+                  <span class="funnel-num">4</span>
+                  <div class="funnel-body">
+                    <div class="funnel-title">Pre-Qualified Match</div>
+                    <div class="funnel-sub">Automated offer ready for desk allocation</div>
+                  </div>
+                  <div class="funnel-val"><b>9,514</b><span>64.2% Final</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="funnel-sla">
+              <span class="legend-item"><i class="icon" data-icon="zap" style="width:13px;height:13px;color:var(--brand-600)"></i>Target Underwriting SLA: &lt; 4 Hours</span>
+              <span class="chip chip-solid-green">REAL-TIME</span>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- ================= Lead queue ================= -->
+        <section class="card">
+          <div class="queue-head tabs" data-tabs style="padding-bottom:12px">
+            <button class="tab is-active" type="button" data-tab>All Leads <span class="tab-count">14,820</span></button>
+            <button class="tab" type="button" data-tab>New / Unassigned <span class="tab-count">342</span></button>
+            <button class="tab" type="button" data-tab>Soft-Pass Passed <span class="tab-count">820</span></button>
+            <button class="tab" type="button" data-tab>Pre-Qualified <span class="tab-count">1,410</span></button>
+            <button class="tab" type="button" data-tab>Sent to App <span class="tab-count">680</span></button>
+            <button class="tab" type="button" data-tab>Dropped / Knockout <span class="tab-count is-red">124</span></button>
+          </div>
+
+          <div class="queue-toolbar">
+            <label class="field field-search">
+              <i class="icon" data-icon="search"></i>
+              <input type="search" placeholder="Search loan ID, PAN, borrower, phone..." aria-label="Search leads">
+              <span class="kbd">⌘K</span>
+            </label>
+            <button class="select" type="button">All Sourcing Channels <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">All Products <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">All Bureau Tiers <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export</button>
+            <button class="select" type="button"><i class="icon" data-icon="printer"></i>Print</button>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:34px"><span class="checkbox" aria-hidden="true"></span></th>
+                  <th>Applicant &amp; Lead Info</th>
+                  <th>Sourcing Channel</th>
+                  <th>Product &amp; Amount</th>
+                  <th>Bureau Score</th>
+                  <th>Pipeline Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-violet avatar-sm">AK</span>
+                      <div>
+                        <div class="cell-main">Ananya Kulkarni <span class="applicant-id">LD-2024-9182</span></div>
+                        <div class="cell-sub">Apex Precision Tooling LLP • PAN: AAJFA9102K</div>
+                        <div class="cell-sub"><i class="icon" data-icon="clock" style="width:10px;height:10px"></i>12 mins ago • Pune, MH</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-main">FinServe Connect</div>
+                    <div class="cell-sub">DSA Tier-1 (#9021)</div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹45,00,000</div>
+                    <div class="cell-sub">MSME Working Capital</div>
+                  </td>
+                  <td><span class="score score-good">+782 CIBIL</span></td>
+                  <td><span class="status status-green"><span class="dot"></span>Approved</span></td>
+                  <td>
+                    <div class="row-actions">
+                      <a class="btn-action" href="lead-detail.html?id=LD-2024-9182"><i class="icon" data-icon="eye"></i>View Details</a>
+                      <a class="btn-action is-primary" href="application.html">Convert <i class="icon" data-icon="arrow-right"></i></a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-violet avatar-sm">VS</span>
+                      <div>
+                        <div class="cell-main">Vikramaditya Singhania <span class="applicant-id">LD-2024-9180</span></div>
+                        <div class="cell-sub">Singhania Warehousing • PAN: ACVPS9810Q</div>
+                        <div class="cell-sub"><i class="icon" data-icon="clock" style="width:10px;height:10px"></i>45 mins ago • Navi Mumbai, MH</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-main">Direct Web Portal</div>
+                    <div class="cell-sub">Self-Serve Form</div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹80,00,000</div>
+                    <div class="cell-sub">Machinery &amp; Medical</div>
+                  </td>
+                  <td><span class="score score-mid">+600 CIBIL</span></td>
+                  <td><span class="status status-amber"><span class="dot"></span>Eligible</span></td>
+                  <td>
+                    <div class="row-actions">
+                      <a class="btn-action" href="lead-detail.html?id=LD-2024-9180"><i class="icon" data-icon="eye"></i>View Details</a>
+                      <a class="btn-action is-primary" href="application.html">Convert <i class="icon" data-icon="arrow-right"></i></a>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-green avatar-sm">MB</span>
+                      <div>
+                        <div class="cell-main">Mohan Bhargav <span class="applicant-id">LD-2024-9179</span></div>
+                        <div class="cell-sub">Sahyadri Agro Processing • PAN: AABMB1209L</div>
+                        <div class="cell-sub"><i class="icon" data-icon="clock" style="width:10px;height:10px"></i>1h 10m ago • Nashik, MH</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-main">Bank Mitra BC</div>
+                    <div class="cell-sub">Node #4120</div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹25,00,000</div>
+                    <div class="cell-sub">Agri Infrastructure Term</div>
+                  </td>
+                  <td><span class="score score-bad">+500 CIBIL</span></td>
+                  <td><span class="status status-red"><span class="dot"></span>Not Approved</span></td>
+                  <td>
+                    <div class="row-actions">
+                      <a class="btn-action" href="lead-detail.html?id=LD-2024-9179"><i class="icon" data-icon="eye"></i>View Details</a>
+                      <a class="btn-action is-primary" href="application.html">Convert <i class="icon" data-icon="arrow-right"></i></a>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 5 of 842 records across 14 institutional co-lenders</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <span class="page-ellipsis">…</span>
+              <button class="page-btn" type="button">169</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

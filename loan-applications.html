@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loan Applications · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow loan applications and underwriting command center for retail, MSME and co-lending portfolios.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Loan Applications · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow loan applications and underwriting command center for retail, MSME and co-lending portfolios.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/pages/applications.css">
+</head>
+<body data-page="applications" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+
+        <!-- ================= Page hero ================= -->
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Main</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="file-text"></i>Loan Application</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Loan Applications</h1>
+              <p class="hero-sub">Central underwriting command center for retail, MSME &amp; co-lending applications across verification, credit assessment, and sanctioning.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="plus"></i>New Application</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ================= KPI strip ================= -->
+        <section class="kpi-grid" aria-label="Application pipeline metrics">
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Active Applications</span>
+              <span class="kpi-icon violet"><i class="icon" data-icon="layers"></i></span>
+            </div>
+            <div class="kpi-value num">2,845</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+12.4% vs last month</span>
+              </div>
+              <div class="kpi-meta"><span>74% Digital • 26% Assisted</span></div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Median Underwriting SLA</span>
+              <span class="kpi-icon violet"><i class="icon" data-icon="clock"></i></span>
+            </div>
+            <div class="kpi-value num">4.8 <small>Hrs</small></div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="chip chip-green"><i class="icon" data-icon="check"></i>Within 6h Target (Green)</span>
+              </div>
+              <div class="kpi-meta"><span>Down from 8.2h baseline</span></div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Sanction Pipeline Value</span>
+              <span class="kpi-icon violet"><i class="icon" data-icon="banknote"></i></span>
+            </div>
+            <div class="kpi-value num">₹186.40 Cr</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta"><span>Avg Ticket: <strong>₹32.5 Lakhs</strong></span></div>
+              <div class="kpi-meta"><span>MSME, LAP &amp; Working Capital</span></div>
+            </div>
+          </article>
+
+          <article class="kpi">
+            <div class="kpi-top">
+              <span class="kpi-label">Approval &amp; Conversion</span>
+              <span class="kpi-icon green"><i class="icon" data-icon="trending-up"></i></span>
+            </div>
+            <div class="kpi-value num">71.8%</div>
+            <div class="kpi-foot">
+              <div class="kpi-meta">
+                <span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+3.5% BRE v4 Optimization</span>
+              </div>
+              <div class="kpi-meta"><span>412 Auto-approved MTD</span></div>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- ================= Applications queue ================= -->
+        <section class="card">
+          <div class="queue-head" style="padding-bottom:12px">
+            <div class="apps-tabs" data-tabs>
+              <button class="tab is-active" type="button" data-tab>All Applications <span class="tab-count">2,845</span></button>
+              <button class="tab" type="button" data-tab>Document Verification <span class="tab-count">620</span></button>
+              <button class="tab" type="button" data-tab>Credit Underwriting <span class="tab-count">845</span></button>
+              <button class="tab" type="button" data-tab>Sanction &amp; Offer <span class="tab-count">512</span></button>
+              <button class="tab" type="button" data-tab>Disbursement Escrow <span class="tab-count">480</span></button>
+              <button class="tab" type="button" data-tab>Rejected</button>
+            </div>
+          </div>
+
+          <div class="queue-toolbar">
+            <label class="field field-search">
+              <i class="icon" data-icon="search"></i>
+              <input type="search" placeholder="Search by Application ID, Entity Name, F..." aria-label="Search applications">
+              <span class="kbd">⌘K</span>
+            </label>
+            <button class="select" type="button">Product: All Types <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Risk Tier: All <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Sourcing Channel: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export CSV / MIS</button>
+          </div>
+
+          <div class="quick-filters">
+            <span class="quick-label">Quick Filters:</span>
+            <button class="quick-filter is-red" type="button"><span class="dot dot-red"></span>Flagged High Priority</button>
+            <button class="quick-filter" type="button"><i class="icon" data-icon="filter" style="width:12px;height:12px"></i>Deviation Required (14)</button>
+            <button class="quick-filter is-green" type="button"><i class="icon" data-icon="check" style="width:12px;height:12px"></i>Ready for Sanction (38)</button>
+            <span class="grow"></span>
+            <a class="link" href="#">Clear All Filters</a>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:34px"><span class="checkbox" aria-hidden="true"></span></th>
+                  <th>Application &amp; Channel</th>
+                  <th>Borrower &amp; Entity</th>
+                  <th>Product &amp; Amount</th>
+                  <th>Credit Score &amp; Risk</th>
+                  <th>Stage &amp; Progress</th>
+                  <th>Desk Assignee</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <a class="app-id" href="application-detail.html?id=APP-2024-8841"><span class="dot dot-red"></span>APP-2024-8841</a>
+                    <div class="cell-sub">Today, 10:24 AM</div>
+                    <div class="cell-sub"><span class="chip chip-gray">DSA TIER-1</span></div>
+                  </td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-violet avatar-sm">AK</span>
+                      <div>
+                        <div class="cell-main">Apex Precision Tooling LLP</div>
+                        <div class="cell-sub">Ananya Kulkarni (Partner)</div>
+                        <div class="cell-sub">PAN: AAJFA9102K • Pune, MH</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹45,00,000</div>
+                    <div class="cell-sub">36 Months @ 11.25%</div>
+                    <div class="cell-sub" style="color:var(--red-700)">MSME Working Capital</div>
+                  </td>
+                  <td><span class="score score-good">782 CIBIL</span></td>
+                  <td>
+                    <div class="stage-cell">
+                      <div class="stage-top"><span>Credit Underwriting</span><span class="stage-step">Step 3/5</span></div>
+                      <div class="stage-track"><span style="width:60%"></span></div>
+                      <div class="stage-note is-violet"><span class="dot"></span>CAM Draft Ready</div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="assignee">
+                      <span class="avatar avatar-violet avatar-sm">RV</span>
+                      <div>
+                        <div class="assignee-name">Rohan Verma</div>
+                        <div class="assignee-role">MSME Desk 04</div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <a class="app-id" href="application-detail.html?id=APP-2024-8835">APP-2024-8835</a>
+                    <div class="cell-sub">Yesterday, 04:40 PM</div>
+                    <div class="cell-sub"><span class="chip chip-gray">DSA TIER-1</span></div>
+                  </td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-pink avatar-sm">RN</span>
+                      <div>
+                        <div class="cell-main">Sanjeevani Specialty Hospital</div>
+                        <div class="cell-sub">Dr. Rajeshwari Nair</div>
+                        <div class="cell-sub">PAN: AFMPN4481P • Bengaluru, KA</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹80,00,000</div>
+                    <div class="cell-sub">60 Months @ 10.75%</div>
+                    <div class="cell-sub">Healthcare Equip LAP</div>
+                  </td>
+                  <td><span class="score score-good">782 CIBIL</span></td>
+                  <td>
+                    <div class="stage-cell">
+                      <div class="stage-top"><span>Sanction &amp; Offer</span><span class="stage-step">Step 4/5</span></div>
+                      <div class="stage-track"><span style="width:80%"></span></div>
+                      <div class="stage-note is-green"><span class="dot"></span>Sanction Letter Issued</div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="assignee">
+                      <span class="avatar avatar-amber avatar-sm">AP</span>
+                      <div>
+                        <div class="assignee-name">Ananya Pathak</div>
+                        <div class="assignee-role">LAP Desk 02</div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <a class="app-id" href="application-detail.html?id=APP-2024-8817"><span class="dot dot-red"></span>APP-2024-8817</a>
+                    <div class="cell-sub">Today, 10:24 AM</div>
+                    <div class="cell-sub"><span class="chip chip-gray">DSA TIER-1</span></div>
+                  </td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-violet avatar-sm">VS</span>
+                      <div>
+                        <div class="cell-main">Singhania Logistics Park</div>
+                        <div class="cell-sub">Vikramaditya Singhania</div>
+                        <div class="cell-sub">PAN: BCDPS9810M • Nagpur, MH</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹1,20,00,000</div>
+                    <div class="cell-sub">48 Months @ 11.50%</div>
+                    <div class="cell-sub">Warehouse Infra Loan</div>
+                  </td>
+                  <td><span class="score score-mid">714 CIBIL</span></td>
+                  <td>
+                    <div class="stage-cell">
+                      <div class="stage-top"><span>Document Verification</span><span class="stage-step">Step 1/5</span></div>
+                      <div class="stage-track is-red"><span style="width:20%"></span></div>
+                      <div class="stage-note is-red"><span class="dot"></span>Bank Statements Pending</div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="assignee">
+                      <span class="avatar avatar-green avatar-sm">SG</span>
+                      <div>
+                        <div class="assignee-name">Sunil Gavaskar</div>
+                        <div class="assignee-role">Operations Desk</div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td><span class="checkbox" aria-hidden="true"></span></td>
+                  <td>
+                    <a class="app-id" href="application-detail.html?id=APP-2024-8819">APP-2024-8819</a>
+                    <div class="cell-sub">14 Oct, 03:30 PM</div>
+                    <div class="cell-sub"><span class="chip chip-green">CO-LENDER API</span></div>
+                  </td>
+                  <td>
+                    <div class="applicant-cell">
+                      <span class="avatar avatar-green avatar-sm">MS</span>
+                      <div>
+                        <div class="cell-main">Sundaram Textiles Pvt Ltd</div>
+                        <div class="cell-sub">Meenakshi Sundaram</div>
+                        <div class="cell-sub">PAN: AATMS5521H • Coimbatore, TN</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="cell-strong num">₹60,00,000</div>
+                    <div class="cell-sub">48 Months @ 10.95%</div>
+                    <div class="cell-sub">Textile Modernization Term</div>
+                  </td>
+                  <td><span class="score score-good">795 CIBIL</span></td>
+                  <td>
+                    <div class="stage-cell">
+                      <div class="stage-top"><span>Disbursement Ready</span><span class="stage-step">Step 5/5</span></div>
+                      <div class="stage-track is-green"><span style="width:100%"></span></div>
+                      <div class="stage-note is-green"><span class="dot"></span>e-NACH &amp; Agreement Signed</div>
+                    </div>
+                  </td>
+                  <td>
+                    <div class="assignee">
+                      <span class="avatar avatar-violet avatar-sm">BB</span>
+                      <div>
+                        <div class="assignee-name">Blessing Bella</div>
+                        <div class="assignee-role">Disbursement Desk</div>
+                      </div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 5 of 842 records across 14 institutional co-lenders</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <span class="page-ellipsis">…</span>
+              <button class="page-btn" type="button">169</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

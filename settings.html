@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Settings · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow workspace settings - profile, preferences, security, API credentials and team.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Settings · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow workspace settings - profile, preferences, security, API credentials and team.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/pages/settings.css">
+</head>
+<body data-page="settings" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="settings"></i>Settings</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Workspace Settings</h1>
+              <p class="hero-sub">Your profile, notification preferences, security controls and workspace team.</p>
+            </div>
+            <div class="hero-actions">
+              <span class="chip chip-green" style="background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.3);color:#fff"><span class="dot" style="background:#6ce9a6"></span>All systems operational</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="settings-grid">
+
+          <nav class="settings-nav" aria-label="Settings sections">
+            <a href="#profile"><i class="icon" data-icon="user-round"></i>Profile</a>
+            <a href="#preferences"><i class="icon" data-icon="bell"></i>Preferences</a>
+            <a href="#security"><i class="icon" data-icon="shield-check"></i>Security</a>
+            <a href="#api"><i class="icon" data-icon="lock"></i>API Credentials</a>
+            <a href="#team"><i class="icon" data-icon="users"></i>Team</a>
+          </nav>
+
+          <div class="settings-col">
+
+            <!-- ============ Profile ============ -->
+            <article class="card" id="profile">
+              <div class="settings-section">
+                <div class="settings-section-title"><i class="icon" data-icon="user-round"></i>Profile</div>
+                <p class="settings-section-sub">This name appears in the header, greetings and audit trail.</p>
+
+                <form data-profile-form novalidate>
+                  <div class="form-grid">
+                    <div class="field-group">
+                      <label class="field-label" for="set-name">Full name</label>
+                      <div class="input"><i class="icon" data-icon="user-round"></i><input id="set-name" name="name" type="text" data-profile-field="name" autocomplete="name"></div>
+                    </div>
+                    <div class="field-group">
+                      <label class="field-label" for="set-email">Work email</label>
+                      <div class="input"><i class="icon" data-icon="mail"></i><input id="set-email" name="email" type="email" data-profile-field="email" autocomplete="email"></div>
+                    </div>
+                    <div class="field-group">
+                      <label class="field-label" for="set-phone">Mobile</label>
+                      <div class="input"><i class="icon" data-icon="phone"></i><input id="set-phone" name="phone" type="tel" data-profile-field="phone" placeholder="+91 98200 00000" autocomplete="tel"></div>
+                    </div>
+                    <div class="field-group">
+                      <label class="field-label" for="set-location">Office location</label>
+                      <div class="input">
+                        <i class="icon" data-icon="map-pin"></i>
+                        <select id="set-location" name="location" data-profile-field="location">
+                          <option value="Mumbai HQ">Mumbai HQ</option>
+                          <option value="Bengaluru">Bengaluru</option>
+                          <option value="Pune">Pune</option>
+                          <option value="Delhi NCR">Delhi NCR</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div class="field-group field-span">
+                      <label class="field-label" for="set-employee-id">Employee ID</label>
+                      <div class="input"><i class="icon" data-icon="badge-check"></i><input id="set-employee-id" type="text" data-profile-field="employeeId" readonly></div>
+                      <span class="readonly-note">Managed by your workspace administrator. Used on sanctions and audit entries.</span>
+                    </div>
+                  </div>
+                  <div class="form-actions">
+                    <button class="btn btn-outline btn-sm" type="reset">Cancel</button>
+                    <button class="btn btn-primary btn-sm" type="submit"><i class="icon" data-icon="check"></i>Save changes</button>
+                  </div>
+                </form>
+              </div>
+            </article>
+
+            <!-- ============ Preferences ============ -->
+            <article class="card" id="preferences">
+              <div class="settings-section">
+                <div class="settings-section-title"><i class="icon" data-icon="bell"></i>Notification Preferences</div>
+                <p class="settings-section-sub">Choose what lands in your inbox and in the console bell.</p>
+
+                <div style="margin-top:8px">
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Underwriting alerts</div><div class="toggle-sub">CAM ready, deviations and sanction requests</div></div>
+                    <button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Underwriting alerts"></button>
+                  </div>
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Disbursement releases</div><div class="toggle-sub">Batch release and settlement failures</div></div>
+                    <button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Disbursement releases"></button>
+                  </div>
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Weekly MIS digest</div><div class="toggle-sub">Portfolio pack every Monday, 8 AM</div></div>
+                    <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Weekly MIS digest"></button>
+                  </div>
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Product updates</div><div class="toggle-sub">New LendFlow features and release notes</div></div>
+                    <button class="switch" type="button" role="switch" aria-checked="false" aria-label="Product updates"></button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ============ Security ============ -->
+            <article class="card" id="security">
+              <div class="settings-section">
+                <div class="settings-section-title"><i class="icon" data-icon="shield-check"></i>Security</div>
+                <p class="settings-section-sub">Password and multi-factor controls for your account.</p>
+
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label class="field-label" for="sec-current">Current password</label>
+                    <div class="input"><i class="icon" data-icon="lock"></i><input id="sec-current" type="password" placeholder="••••••••" autocomplete="current-password"></div>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="sec-new">New password</label>
+                    <div class="input"><i class="icon" data-icon="lock"></i><input id="sec-new" type="password" placeholder="Minimum 6 characters" autocomplete="new-password"></div>
+                  </div>
+                </div>
+
+                <div style="margin-top:14px">
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Two-factor authentication</div><div class="toggle-sub">TOTP authenticator app · recommended</div></div>
+                    <button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Two-factor authentication"></button>
+                  </div>
+                  <div class="toggle-row">
+                    <div><div class="toggle-title">Session timeout</div><div class="toggle-sub">Auto sign-out after 30 minutes idle</div></div>
+                    <button class="switch is-on" type="button" role="switch" aria-checked="true" aria-label="Session timeout"></button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- ============ API credentials ============ -->
+            <article class="card" id="api">
+              <div class="settings-section">
+                <div class="settings-section-title"><i class="icon" data-icon="lock"></i>API Credentials</div>
+                <p class="settings-section-sub">Keys used by partner connectors and the co-lending APIs.</p>
+
+                <div class="form-grid">
+                  <div class="field-group">
+                    <label class="field-label" for="api-key-id">Key ID</label>
+                    <div class="input"><i class="icon" data-icon="git-branch"></i><input id="api-key-id" type="text" value="lf_live_9f2c4a" readonly></div>
+                  </div>
+                  <div class="field-group">
+                    <label class="field-label" for="api-secret">Secret</label>
+                    <div class="input"><i class="icon" data-icon="lock"></i><input id="api-secret" type="text" data-api-secret value="lf_live_9f••••••••c41d" readonly></div>
+                  </div>
+                </div>
+
+                <div class="form-actions">
+                  <button class="btn btn-outline btn-sm" type="button" data-regenerate-key><i class="icon" data-icon="refresh-ccw"></i>Regenerate secret</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- ============ Team ============ -->
+            <article class="card" id="team">
+              <div class="settings-section">
+                <div class="settings-section-title"><i class="icon" data-icon="users"></i>Workspace Team</div>
+                <p class="settings-section-sub">6 members · 3 desks · roles managed by admin.</p>
+
+                <div style="margin-top:8px">
+                  <div class="team-row">
+                    <span class="avatar avatar-violet avatar-sm">BB</span>
+                    <div><div class="team-name" data-user-name>Blessing Bella</div><div class="team-role">Disbursement Desk · Admin</div></div>
+                    <span class="status status-green"><span class="dot"></span>Active</span>
+                  </div>
+                  <div class="team-row">
+                    <span class="avatar avatar-violet avatar-sm">RV</span>
+                    <div><div class="team-name">Rohan Verma</div><div class="team-role">MSME Desk 04 · Underwriter</div></div>
+                    <span class="status status-green"><span class="dot"></span>Active</span>
+                  </div>
+                  <div class="team-row">
+                    <span class="avatar avatar-amber avatar-sm">AP</span>
+                    <div><div class="team-name">Ananya Pathak</div><div class="team-role">LAP Desk 02 · Credit officer</div></div>
+                    <span class="status status-green"><span class="dot"></span>Active</span>
+                  </div>
+                  <div class="team-row">
+                    <span class="avatar avatar-green avatar-sm">SG</span>
+                    <div><div class="team-name">Sunil Gavaskar</div><div class="team-role">Operations Desk · Analyst</div></div>
+                    <span class="status status-amber"><span class="dot"></span>Invited</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/forms.js"></script>
+  <script src="js/pages/settings.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

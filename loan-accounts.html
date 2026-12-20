@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loan Accounts · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow loan accounts - outstanding book, EMI schedules and account health.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Loan Accounts · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow loan accounts - outstanding book, EMI schedules and account health.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="loan-accounts" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Portfolio &amp; Ops</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="wallet"></i>Loan Accounts</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Loan Accounts Book</h1>
+              <p class="hero-sub">Servicing view of every active account - outstanding principal, EMI schedule and repayment health.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="download"></i>Export Book</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="refresh-ccw"></i>Recalculate Interest</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Active Accounts</span><span class="kpi-icon violet"><i class="icon" data-icon="wallet"></i></span></div>
+            <div class="kpi-value num">12,480</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+8.4% WoW</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Outstanding Book</span><span class="kpi-icon green"><i class="icon" data-icon="banknote"></i></span></div>
+            <div class="kpi-value num">₹842 Cr</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Direct ₹354 Cr · Co-lent ₹488 Cr</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Ticket</span><span class="kpi-icon violet"><i class="icon" data-icon="percent"></i></span></div>
+            <div class="kpi-value num">₹28.4 L</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Blended across product mix</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Gross NPA</span><span class="kpi-icon red"><i class="icon" data-icon="alert-triangle"></i></span></div>
+            <div class="kpi-value num">0.88%</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-down"><i class="icon" data-icon="arrow-down-right"></i>-8.5% QoQ</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Account Servicing</h2>
+              <span class="chip chip-violet">12,480 active</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Accounts</button>
+              <button class="queue-tab" type="button" data-tab>Due This Week</button>
+              <button class="queue-tab" type="button" data-tab>Overdue</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search loan account or borrower..." aria-label="Search loan accounts"></label>
+            <button class="select" type="button">Product: All Types <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Status: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="printer"></i>Print</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Loan Account</th><th>Borrower</th><th>Product</th><th>Outstanding</th><th>EMI</th><th>Next Due</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-081</span></td>
+                  <td><div class="cell-main">Danielle Martins</div><div class="cell-sub">TCS Ltd · Salaried</div></td>
+                  <td>Personal Flexi</td>
+                  <td class="cell-strong num">₹22,40,000</td>
+                  <td class="num">₹68,412</td>
+                  <td>05 Jan 2027</td>
+                  <td><span class="status status-green"><span class="dot"></span>Regular</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-065</span></td>
+                  <td><div class="cell-main">Meek Jordan</div><div class="cell-sub">Jordan Traders · Retail</div></td>
+                  <td>MSME Term Loan</td>
+                  <td class="cell-strong num">₹68,10,000</td>
+                  <td class="num">₹1,42,880</td>
+                  <td>05 Jan 2027</td>
+                  <td><span class="status status-green"><span class="dot"></span>Regular</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-084</span></td>
+                  <td><div class="cell-main">Dr. Sunita Rao</div><div class="cell-sub">Apex Hospital</div></td>
+                  <td>Loan Against Property</td>
+                  <td class="cell-strong num">₹1,02,00,000</td>
+                  <td class="num">₹2,18,540</td>
+                  <td>05 Jan 2027</td>
+                  <td><span class="status status-amber"><span class="dot"></span>EMI bounced</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-092</span></td>
+                  <td><div class="cell-main">Meek Jordan</div><div class="cell-sub">Jordan Traders · Retail</div></td>
+                  <td>Professional Loan</td>
+                  <td class="cell-strong num">₹31,80,000</td>
+                  <td class="num">₹74,220</td>
+                  <td>10 Jan 2027</td>
+                  <td><span class="status status-green"><span class="dot"></span>Regular</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-106</span></td>
+                  <td><div class="cell-main">Rajesh Kulkarni</div><div class="cell-sub">Zenith Precision</div></td>
+                  <td>Personal Flexi</td>
+                  <td class="cell-strong num">₹86,20,000</td>
+                  <td class="num">₹1,96,400</td>
+                  <td>12 Jan 2027</td>
+                  <td><span class="status status-red"><span class="dot"></span>30+ DPD</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 5 of 12,480 active accounts</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <span class="page-ellipsis">…</span>
+              <button class="page-btn" type="button">2496</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

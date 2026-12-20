@@ -1,0 +1,337 @@
+/* ============================================================
+   Pages: Lead detail / Application detail
+   ============================================================ */
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.detail-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* ---------- Panels ---------- */
+
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.panel-title .icon {
+  width: 16px;
+  height: 16px;
+  color: var(--brand-600);
+}
+
+.panel-body {
+  padding: 16px 18px 18px;
+}
+
+/* ---------- Key / value grid ---------- */
+
+.kv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px 20px;
+}
+
+.kv-label {
+  font-size: 9px;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--ink-400);
+}
+
+.kv-value {
+  margin-top: 2px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-900);
+  overflow-wrap: anywhere;
+}
+
+.kv-value.is-muted {
+  color: var(--ink-500);
+  font-weight: 500;
+}
+
+/* ---------- Bureau / risk ---------- */
+
+.risk-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.risk-score {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+}
+
+.risk-score b {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.risk-scale {
+  flex: 1;
+  min-width: 0;
+}
+
+.risk-track {
+  height: 7px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--red-600) 0 34%, var(--amber-600) 34% 55%, var(--green-600) 55% 100%);
+  position: relative;
+  opacity: 0.85;
+}
+
+.risk-pin {
+  position: absolute;
+  top: -4px;
+  width: 4px;
+  height: 15px;
+  border-radius: 2px;
+  background: var(--ink-900);
+  transform: translateX(-50%);
+}
+
+.risk-hint {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8.5px;
+  color: var(--ink-400);
+  margin-top: 4px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.flag-row {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Documents ---------- */
+
+.doc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.doc-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface-soft);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink-700);
+}
+
+.doc-row .status {
+  padding: 2px 8px;
+  font-size: 9.5px;
+}
+
+/* ---------- Timeline ---------- */
+
+.timeline {
+  padding: 6px 18px 16px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px 0;
+  position: relative;
+}
+
+.timeline-item + .timeline-item {
+  border-top: 1px dashed var(--line);
+}
+
+.timeline-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--brand-600);
+  margin-top: 4px;
+  flex: none;
+  box-shadow: 0 0 0 3px var(--brand-50);
+}
+
+.timeline-time {
+  font-size: 9.5px;
+  color: var(--ink-400);
+  font-weight: 600;
+}
+
+.timeline-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-900);
+  margin-top: 1px;
+}
+
+.timeline-note {
+  font-size: 10.5px;
+  color: var(--ink-500);
+  margin-top: 1px;
+}
+
+/* ---------- Notes ---------- */
+
+.note-box {
+  padding: 14px 18px 18px;
+}
+
+.note-box textarea {
+  width: 100%;
+  min-height: 72px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 9px 11px;
+  resize: vertical;
+  font: inherit;
+  font-size: 12px;
+  outline: 0;
+}
+
+.note-box textarea:focus {
+  border-color: var(--brand-400);
+  box-shadow: 0 0 0 3px var(--brand-50);
+}
+
+.note-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+/* ---------- Application stage line ---------- */
+
+.stage-line {
+  display: flex;
+  gap: 6px;
+  padding: 16px 18px 18px;
+  flex-wrap: wrap;
+}
+
+.stage-node {
+  flex: 1;
+  min-width: 140px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 9px 11px;
+  background: var(--surface-soft);
+}
+
+.stage-node.is-current {
+  background: var(--brand-50);
+  border-color: var(--brand-200);
+}
+
+.stage-node.is-done {
+  background: var(--green-50);
+  border-color: var(--green-100);
+}
+
+.stage-node-label {
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--ink-400);
+}
+
+.stage-node.is-current .stage-node-label { color: var(--brand-600); }
+.stage-node.is-done .stage-node-label { color: var(--green-600); }
+
+.stage-node-title {
+  margin-top: 2px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--ink-800);
+}
+
+/* ---------- Empty state ---------- */
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  min-height: 320px;
+  padding: 40px;
+  background: var(--surface);
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--r-md);
+  color: var(--ink-500);
+}
+
+.empty-state .icon {
+  width: 34px;
+  height: 34px;
+  color: var(--ink-300);
+}
+
+.empty-state h2 {
+  font-size: 16px;
+  color: var(--ink-900);
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 1200px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 680px) {
+  .kv-grid {
+    grid-template-columns: 1fr;
+  }
+}

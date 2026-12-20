@@ -1,0 +1,99 @@
+/* ============================================================
+   Page: Overview - lending command dashboard
+   ============================================================ */
+
+.overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
+  gap: 16px;
+}
+
+.range-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.range-tab {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  white-space: nowrap;
+}
+
+.range-tab:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.range-tab.is-active {
+  background: #fff;
+  color: var(--brand-700);
+}
+
+.chart-card-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  padding: 16px 18px 8px;
+}
+
+.chart-card-head .legend {
+  margin-top: 2px;
+}
+
+.chart-footer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 12px 18px;
+  border-top: 1px solid var(--line);
+  font-size: 11.5px;
+  color: var(--ink-600);
+}
+
+.chart-footer b {
+  color: var(--ink-900);
+  font-weight: 700;
+}
+
+.chart-footer .legend-item {
+  gap: 7px;
+}
+
+.donut-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.donut-card .card-head {
+  padding-bottom: 0;
+}
+
+.bank-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11.5px;
+  color: var(--ink-700);
+}
+
+.bank-cell .icon {
+  width: 12px;
+  height: 12px;
+  color: var(--green-600);
+}
+
+@media (max-width: 1280px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}

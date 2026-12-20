@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collections &amp; NPA · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow collections and NPA watchlist - DPD buckets, overdue amounts and recovery owners.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Collections &amp; NPA · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow collections and NPA watchlist - DPD buckets, overdue amounts and recovery owners.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="collections" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Portfolio &amp; Ops</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="refresh-ccw"></i>Collections &amp; NPA</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Collections &amp; NPA Watchlist</h1>
+              <p class="hero-sub">Bucket-wise delinquency tracking, recovery ownership and provisioning across the live book.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="download"></i>Recovery Report</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="users"></i>Assign Cases</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Collections Efficiency</span><span class="kpi-icon green"><i class="icon" data-icon="trending-up"></i></span></div>
+            <div class="kpi-value num">96.4%</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+1.8% recovery</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">DPD 30+ Risk</span><span class="kpi-icon violet"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">1.42%</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="chip chip-green">Low</span><span>of total book</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Watchlist Exposure</span><span class="kpi-icon red"><i class="icon" data-icon="alert-triangle"></i></span></div>
+            <div class="kpi-value num">₹2.85 Cr</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>58 cases · PCR 92% insured</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Recovered (QTD)</span><span class="kpi-icon green"><i class="icon" data-icon="banknote"></i></span></div>
+            <div class="kpi-value num">₹42.8 L</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+8.5% QoQ</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Delinquency Buckets</h2>
+              <span class="chip chip-violet">58 cases</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Buckets</button>
+              <button class="queue-tab" type="button" data-tab>SMA-1</button>
+              <button class="queue-tab" type="button" data-tab>SMA-2</button>
+              <button class="queue-tab" type="button" data-tab>NPA</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search loan ID or borrower..." aria-label="Search collections"></label>
+            <button class="select" type="button">Bucket: All <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Owner: All <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Loan Account</th><th>Borrower</th><th>Bucket</th><th>Overdue Amount</th><th>DPD</th><th>Recovery Owner</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-106</span></td>
+                  <td><div class="cell-main">Rajesh Kulkarni</div><div class="cell-sub">Zenith Precision · Mfg</div></td>
+                  <td><span class="chip chip-amber">SMA-2</span></td>
+                  <td class="cell-strong num">₹3,92,800</td>
+                  <td class="num">42 days</td>
+                  <td>Priya N. · Desk 02</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Follow-up</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-084</span></td>
+                  <td><div class="cell-main">Dr. Sunita Rao</div><div class="cell-sub">Apex Hospital</div></td>
+                  <td><span class="chip chip-amber">SMA-1</span></td>
+                  <td class="cell-strong num">₹2,18,540</td>
+                  <td class="num">18 days</td>
+                  <td>Arjun M. · Desk 01</td>
+                  <td><span class="status status-violet"><span class="dot"></span>Noticed</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-047</span></td>
+                  <td><div class="cell-main">Sundaram Textiles</div><div class="cell-sub">Meenakshi Sundaram</div></td>
+                  <td><span class="chip chip-red">NPA</span></td>
+                  <td class="cell-strong num">₹1,42,00,000</td>
+                  <td class="num">124 days</td>
+                  <td>Legal · Recovery Cell</td>
+                  <td><span class="status status-red"><span class="dot"></span>Legal notice</span></td>
+                </tr>
+                <tr>
+                  <td><span class="cell-id">#LN-2025-019</span></td>
+                  <td><div class="cell-main">Vikramaditya Singhania</div><div class="cell-sub">Singhania Warehousing</div></td>
+                  <td><span class="chip chip-amber">SMA-2</span></td>
+                  <td class="cell-strong num">₹6,40,000</td>
+                  <td class="num">36 days</td>
+                  <td>Priya N. · Desk 02</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Follow-up</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 4 of 58 watchlist cases · Gross NPA 0.88%</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

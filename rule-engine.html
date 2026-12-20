@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rule Engine · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow rule engine - BRE rulecards, versions and evaluation telemetry.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Rule Engine · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow rule engine - BRE rulecards, versions and evaluation telemetry.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+</head>
+<body data-page="rule-engine" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="git-branch"></i>Rule Engine</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">BRE Rule Engine</h1>
+              <p class="hero-sub">Versioned rulecards that drive lead triage, pre-qualification and auto-decisioning across every product.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="history"></i>Change Log</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="plus"></i>New Rulecard</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Active Rulecards</span><span class="kpi-icon violet"><i class="icon" data-icon="git-branch"></i></span></div>
+            <div class="kpi-value num">42</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>12 product families</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Rules Evaluated (24h)</span><span class="kpi-icon green"><i class="icon" data-icon="zap"></i></span></div>
+            <div class="kpi-value num">1.24 M</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+6.8% vs yesterday</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Avg Eval Time</span><span class="kpi-icon dark"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">84 <small>ms</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>p95 210 ms · within SLA</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Last Publish</span><span class="kpi-icon violet"><i class="icon" data-icon="history"></i></span></div>
+            <div class="kpi-value num">2 <small>h ago</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>MSME-01 v4.2 by Rohan V.</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Rulecards</h2>
+              <span class="chip chip-violet">v4.2 live</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All Rulecards</button>
+              <button class="queue-tab" type="button" data-tab>Draft</button>
+              <button class="queue-tab" type="button" data-tab>Retired</button>
+            </div>
+          </div>
+          <div class="queue-toolbar">
+            <label class="field field-search"><i class="icon" data-icon="search"></i><input type="search" placeholder="Search rulecard or product..." aria-label="Search rulecards"></label>
+            <button class="select" type="button">Product: All Types <i class="icon" data-icon="chevron-down"></i></button>
+            <button class="select" type="button">Environment: Prod <i class="icon" data-icon="chevron-down"></i></button>
+            <span class="grow"></span>
+            <button class="select" type="button"><i class="icon" data-icon="download"></i>Export JSON</button>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Rulecard</th><th>Version</th><th>Products</th><th>Rules</th><th>Last Published</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="cell-main">MSME-01 · Business Credit</div><div class="cell-sub">BRE v4 engine</div></td>
+                  <td><span class="chip chip-violet">v4.2</span></td>
+                  <td>MSME WC · Term</td>
+                  <td class="num">128</td>
+                  <td>Today, 12:10 PM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Live</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">RET-02 · Personal Loan</div><div class="cell-sub">BRE v4 engine</div></td>
+                  <td><span class="chip chip-violet">v3.8</span></td>
+                  <td>Personal Flexi</td>
+                  <td class="num">96</td>
+                  <td>Yesterday, 06:22 PM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Live</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">MORT-03 · Home &amp; Housing</div><div class="cell-sub">BRE v4 engine</div></td>
+                  <td><span class="chip chip-violet">v2.1</span></td>
+                  <td>Home Loan · LAP</td>
+                  <td class="num">142</td>
+                  <td>12 Dec 2026</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Draft</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">COLI-05 · Co-lending overlay</div><div class="cell-sub">BRE v4 engine</div></td>
+                  <td><span class="chip chip-violet">v1.4</span></td>
+                  <td>All co-lent</td>
+                  <td class="num">58</td>
+                  <td>10 Dec 2026</td>
+                  <td><span class="status status-green"><span class="dot"></span>Live</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 4 of 42 rulecards · sandbox mirrored</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn" type="button" aria-label="Previous page"><i class="icon" data-icon="chevron-left"></i></button>
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button">3</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

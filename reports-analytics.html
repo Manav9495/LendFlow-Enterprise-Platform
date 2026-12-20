@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reports &amp; Analytics · LendFlow Enterprise Platform</title>
+  <meta name="description" content="LendFlow reports and analytics - saved reports, scheduled exports and data freshness.">
+  <meta name="author" content="Manav Tyagi · manavportfolio.in">
+  <meta name="application-name" content="LendFlow Enterprise Platform">
+  <meta name="theme-color" content="#5514ba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LendFlow Enterprise Platform">
+  <meta property="og:title" content="Reports &amp; Analytics · LendFlow Enterprise Platform">
+  <meta property="og:description" content="LendFlow reports and analytics - saved reports, scheduled exports and data freshness.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/components/shell.css">
+  <link rel="stylesheet" href="css/components/ui.css">
+  <link rel="stylesheet" href="css/components/charts.css">
+</head>
+<body data-page="reports" data-auth="required">
+  <div class="app">
+    <aside class="sidebar" data-shell="sidebar"></aside>
+    <div class="app-main">
+      <header class="topbar" data-shell="topbar"></header>
+
+      <main class="page">
+        <section class="hero">
+          <div class="hero-crumbs">
+            <span class="crumb"><i class="icon" data-icon="layout-dashboard"></i>Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb">Platform</span>
+            <span class="crumb-sep">›</span>
+            <span class="crumb"><i class="icon" data-icon="chart-line"></i>Reports &amp; Analytics</span>
+          </div>
+          <div class="hero-row">
+            <div>
+              <h1 class="hero-title">Reports &amp; Analytics</h1>
+              <p class="hero-sub">Saved report library, scheduled exports and warehouse freshness for credit, ops and finance teams.</p>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-ghost-light" type="button"><i class="icon" data-icon="download"></i>Export MIS</button>
+              <button class="btn btn-white" type="button"><i class="icon" data-icon="plus"></i>New Report</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="kpi-grid">
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Scheduled Reports</span><span class="kpi-icon violet"><i class="icon" data-icon="calendar"></i></span></div>
+            <div class="kpi-value num">26</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Daily 14 · Weekly 8 · Monthly 4</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Ad-hoc Runs (MTD)</span><span class="kpi-icon green"><i class="icon" data-icon="zap"></i></span></div>
+            <div class="kpi-value num">148</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span class="delta delta-up"><i class="icon" data-icon="arrow-up-right"></i>+18 vs last month</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Data Latency</span><span class="kpi-icon dark"><i class="icon" data-icon="clock"></i></span></div>
+            <div class="kpi-value num">5 <small>Mins</small></div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>Streaming warehouse sync</span></div></div>
+          </article>
+          <article class="kpi">
+            <div class="kpi-top"><span class="kpi-label">Exports (MTD)</span><span class="kpi-icon violet"><i class="icon" data-icon="download"></i></span></div>
+            <div class="kpi-value num">1,204</div>
+            <div class="kpi-foot"><div class="kpi-meta"><span>CSV 71% · XLSX 29%</span></div></div>
+          </article>
+        </section>
+
+        <section class="card">
+          <div class="card-head" style="padding-bottom:14px">
+            <div>
+              <h2 class="card-title">Underwriting Throughput</h2>
+              <p class="card-sub">Applications processed per month (₹ Cr sanctioned)</p>
+            </div>
+            <div class="legend">
+              <span class="legend-item"><span class="legend-dot" style="background:var(--brand-600)"></span>Sanctioned</span>
+              <span class="legend-item"><span class="legend-dot" style="background:#cfc2ee"></span>Pipeline</span>
+            </div>
+          </div>
+          <div class="card-body" style="padding-top:0">
+            <div class="bar-chart">
+              <div class="bar-axis"><span>₹200 Cr</span><span>₹150 Cr</span><span>₹100 Cr</span><span>₹50 Cr</span><span>0</span></div>
+              <div class="bar-plot">
+                <div class="bar-group"><span class="bar bar-primary" style="height:42%"></span><span class="bar bar-soft" style="height:58%"></span><span class="bar-label">Sep</span></div>
+                <div class="bar-group"><span class="bar bar-primary" style="height:56%"></span><span class="bar bar-soft" style="height:64%"></span><span class="bar-label">Oct</span></div>
+                <div class="bar-group"><span class="bar bar-primary" style="height:61%"></span><span class="bar bar-soft" style="height:70%"></span><span class="bar-label">Nov</span></div>
+                <div class="bar-group"><span class="bar bar-primary" style="height:74%"></span><span class="bar bar-soft" style="height:82%"></span><span class="bar-label">Dec</span></div>
+                <div class="bar-group"><span class="bar bar-primary" style="height:86%"></span><span class="bar bar-soft" style="height:74%"></span><span class="bar-label">Jan</span></div>
+                <div class="bar-group"><span class="bar bar-primary" style="height:92%"></span><span class="bar bar-soft" style="height:80%"></span><span class="bar-label">Feb</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="queue-head">
+            <div class="queue-head-left">
+              <h2 class="queue-title">Saved Reports</h2>
+              <span class="chip chip-violet">26 saved</span>
+            </div>
+            <div class="queue-tabs" data-tabs>
+              <button class="queue-tab is-active" type="button" data-tab>All</button>
+              <button class="queue-tab" type="button" data-tab>Scheduled</button>
+              <button class="queue-tab" type="button" data-tab>Shared</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Report</th><th>Type</th><th>Frequency</th><th>Owner</th><th>Last Run</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><div class="cell-main">Portfolio MIS Pack</div><div class="cell-sub">Executive · direct + co-lending</div></td>
+                  <td><span class="chip chip-gray">XLSX</span></td>
+                  <td>Daily</td>
+                  <td>Blessing Bella</td>
+                  <td>Today, 06:00 AM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Delivered</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">Underwriting SLA Report</div><div class="cell-sub">Credit desk performance</div></td>
+                  <td><span class="chip chip-gray">PDF</span></td>
+                  <td>Weekly</td>
+                  <td>Rohan Verma</td>
+                  <td>Mon, 08:00 AM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Delivered</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">Collections &amp; NPA Watch</div><div class="cell-sub">Bucket-wise delinquency</div></td>
+                  <td><span class="chip chip-gray">CSV</span></td>
+                  <td>Daily</td>
+                  <td>Priya Nair</td>
+                  <td>Today, 07:30 AM</td>
+                  <td><span class="status status-green"><span class="dot"></span>Delivered</span></td>
+                </tr>
+                <tr>
+                  <td><div class="cell-main">Co-Lending Settlement</div><div class="cell-sub">Partner bank statement</div></td>
+                  <td><span class="chip chip-gray">XLSX</span></td>
+                  <td>Monthly</td>
+                  <td>Finance Ops</td>
+                  <td>01 Dec, 09:00 AM</td>
+                  <td><span class="status status-amber"><span class="dot"></span>Queued</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-foot">
+            <span class="table-foot-note">Showing 1 to 4 of 26 saved reports</span>
+            <nav class="pagination" aria-label="Pagination">
+              <button class="page-btn is-active" type="button">1</button>
+              <button class="page-btn" type="button">2</button>
+              <button class="page-btn" type="button" aria-label="Next page"><i class="icon" data-icon="chevron-right"></i></button>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/components/icons.js"></script>
+  <script src="js/services/auth.js"></script>
+  <script src="js/components/shell.js"></script>
+  <script src="js/components/tabs.js"></script>
+  <script src="js/components/ui-actions.js"></script>
+  <script src="js/components/motion.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
