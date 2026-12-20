@@ -60,3 +60,21 @@ npx serve .
 - `LICENSE` and `NOTICE` at the root carry the ownership statement, permitted use and third-party notices. Ownership: **manavportfolio.in** - contact `contact@manavportfolio.in`. The legal pages (`license.html`, `terms.html`) mirror this.
 - Skills in `skills/` are managed copies synced from **Manav-Design-Rull-Book** - never edit them here; edit the book and run `node scripts/sync-skills.mjs --apply`.
 - Inter is self-hosted in `assets/fonts/` so the design renders offline and without CDN dependencies.
+
+## Licences
+
+This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
+(ManavPortfolio Proprietary). The other licence texts are kept in the [`licences/`](licences)
+directory for reference and apply only to the asset types listed for them — they do
+not all govern the same files at the same time.
+
+| Licence | Applies to | Text file |
+| --- | --- | --- |
+| ManavPortfolio Proprietary | UI/UX case studies · Product design concepts · Design systems | [licences/LICENSE-ManavPortfolio-Proprietary.txt](licences/LICENSE-ManavPortfolio-Proprietary.txt) |
+| PolyForm Noncommercial | Personal websites · React applications | [licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt](licences/LICENSE-PolyForm-Noncommercial-1.0.0.txt) |
+| CC BY-NC 4.0 | AI Agent Skills · Prompt collections | [licences/LICENSE-CC-BY-NC-4.0.txt](licences/LICENSE-CC-BY-NC-4.0.txt) |
+| CC BY-NC-ND 4.0 | Original illustrations | [licences/LICENSE-CC-BY-NC-ND-4.0.txt](licences/LICENSE-CC-BY-NC-ND-4.0.txt) |
+| MIT | Open-source repositories | [licences/LICENSE-MIT.txt](licences/LICENSE-MIT.txt) |
+
+For licensing or collaboration enquiries, write to
+[contact@manavportfolio.in](mailto:contact@manavportfolio.in).

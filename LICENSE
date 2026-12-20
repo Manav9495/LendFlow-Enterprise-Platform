@@ -1,33 +1,21 @@
-LendFlow Enterprise Platform
-Copyright © 2026 Manav Tyagi · manavportfolio.in
-All rights reserved.
+ManavPortfolio Proprietary License
 
-This project - its interface design, design system, copy, component library and
-source code - is the property of manavportfolio.in and is created and maintained
-by Manav Tyagi.
+Copyright (c) 2026 Manav Tyagi (Manav Portfolio, manavportfolio.in). All rights reserved.
 
-LendFlow Enterprise Platform is a home-grown, re-imagined visual example, created
-independently from scratch. It is a ground-up recreation of the fintech product
-areas and workflows worked on at BharatEarns, and contains no proprietary
-BharatEarns UI, internal code or company assets. It is not affiliated with,
-endorsed by or sponsored by BharatEarns, or by any lender named in the interface.
-All borrower names, entities, PANs, amounts and IDs are fictional.
+This repository and the work it contains are published under the manavportfolio.in domain
+and are the property of Manav Portfolio.
 
-PERMITTED USE
+UI/UX case studies, product design concepts and design systems in this repository are
+imaginary concept projects created by Manav Tyagi from his professional experience.
+Project names, screens, copy and visual design are proprietary to Manav Portfolio.
 
-You may view this project and reference it for its portfolio demonstration. You
-may not resell, sublicense or commercially redistribute the interface or its
-code, reuse the design system, layouts or copy in another product, remove or
-alter the attribution to manavportfolio.in, or represent this demo as a real
-lending product or as your own work, without prior written permission.
+Unless otherwise stated in writing, no part of this work may be copied, reproduced,
+republished, adapted, distributed or used commercially without prior written permission.
 
-THIRD-PARTY COMPONENTS
+Educational and inspirational use is welcome: you may view, study and take
+inspiration from this portfolio for learning purposes. Copying screens, code
+or copy into your own work, redistribution and commercial use require prior
+written permission.
 
-Open-source assets used in this project (Lucide icons, Inter typeface, skills
-mirrored from the Manav-Design-Rull-Book registry) remain under their own
-upstream licenses. See the NOTICE file for details.
-
-CONTACT
-
+For licensing, collaboration or commercial use enquiries, contact:
 contact@manavportfolio.in
-https://manavportfolio.in
