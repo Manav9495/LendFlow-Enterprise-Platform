@@ -1,6 +1,6 @@
 # AGENTS - LendFlow Enterprise Platform
 
-> Property of [manavportfolio.in](https://manavportfolio.in) · Maintained by Manav Tyagi.
+> Property of [manavportfolio.in](https://manavportfolio.in) · Maintained by manavportfolio.in.
 
 ## What this is
 
@@ -31,4 +31,4 @@ Static multi-page design showcase (no build step) re-imagining the LendFlow lend
 - Every page keeps: sidebar (except auth/wizard), topbar, violet page hero with breadcrumbs, KPI strip where applicable, and a data table or card grid.
 - Attribution: the sidebar footer carries "Property of manavportfolio.in" (+ contact@manavportfolio.in) plus License / Terms links (`license.html`, `terms.html` at the root). Every page also ends with the `page-credit` footer. Do not remove either.
 - Ownership context: this is a ground-up recreation of fintech work areas from BharatEarns - home-grown and re-imagined, never proprietary company UI, code or assets. The legal pages state this; keep them accurate if the project changes.
-- Demo identity: `blessing@lendflow.in` / any 6+ char password.
+- Demo identity: `contact@manavportfolio.in` / any 6+ char password.

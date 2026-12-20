@@ -37,7 +37,7 @@ window.APPLICATIONS = [
       { time: "Today, 10:24 AM", title: "CAM draft generated", note: "Credit memo v2 · pending desk review" },
       { time: "Today, 09:12 AM", title: "Moved to Credit Underwriting", note: "Stage 3/5 · assignee Rohan Verma" },
       { time: "Yesterday, 06:40 PM", title: "Document verification completed", note: "4 documents checked · 1 flagged" },
-      { time: "14 Oct, 03:30 PM", title: "Application created from lead LD-2024-9182", note: "Converted by Blessing Bella" }
+      { time: "14 Oct, 03:30 PM", title: "Application created from lead LD-2024-9182", note: "Converted by Manav Portfolio" }
     ]
   },
   {
@@ -122,7 +122,7 @@ window.APPLICATIONS = [
     step: 5,
     stageNote: "e-NACH & Agreement Signed",
     noteTone: "green",
-    assignee: { name: "Blessing Bella", role: "Disbursement Desk", initials: "BB", tone: "violet" },
+    assignee: { name: "Manav Portfolio", role: "Disbursement Desk", initials: "MP", tone: "violet" },
     bureau: 795,
     scoreTone: "good",
     pd: "1.1%",

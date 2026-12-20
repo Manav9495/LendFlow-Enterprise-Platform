@@ -613,7 +613,7 @@
   /* ---------- Page CTA map ---------- */
 
   var VERSIONS = [
-    { time: "18 Dec 2026 · 12:10 PM", title: "v4.2 published", note: "L3 limit raised to ₹5 Cr · by Manav Tyagi" },
+    { time: "18 Dec 2026 · 12:10 PM", title: "v4.2 published", note: "L3 limit raised to ₹5 Cr · by manavportfolio.in" },
     { time: "02 Dec 2026 · 04:26 PM", title: "v4.1 published", note: "Co-lending consent condition added" },
     { time: "14 Nov 2026 · 10:02 AM", title: "v4.0 published", note: "Maker-checker quorum changed to 3" }
   ];

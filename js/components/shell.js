@@ -96,7 +96,7 @@
     var host = document.querySelector('[data-shell="topbar"]');
     if (!host) return;
 
-    var user = currentUser() || { name: "Blessing Bella", email: "blessing@lendflow.in", location: "Mumbai HQ" };
+    var user = currentUser() || { name: "Manav Portfolio", email: "contact@manavportfolio.in", location: "Mumbai HQ" };
     var initials = window.Auth ? Auth.initials(user.name) : "BB";
 
     host.innerHTML = [

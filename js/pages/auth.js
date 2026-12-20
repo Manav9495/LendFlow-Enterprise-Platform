@@ -71,8 +71,8 @@
       });
     } else {
       var displayName =
-        email === "blessing@lendflow.in"
-          ? "Blessing Bella"
+        email === "contact@manavportfolio.in"
+          ? "Manav Portfolio"
           : titleCase(email.split("@")[0].replace(/[._-]+/g, " "));
 
       var existing = Auth.getUser();

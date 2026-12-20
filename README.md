@@ -3,11 +3,11 @@
 
 
 > **Owned by [Manav Portfolio](https://manavportfolio.in)** — published under the
-> manavportfolio.in domain. Personal project by Manav Tyagi. Educational and
+> manavportfolio.in domain. Personal project by manavportfolio.in. Educational and
 > inspirational viewing is welcome; any other use requires prior written
 > permission — contact [contact@manavportfolio.in](mailto:contact@manavportfolio.in) first.
 
-> **Property of [manavportfolio.in](https://manavportfolio.in)** · Maintained by Manav Tyagi.
+> **Property of [manavportfolio.in](https://manavportfolio.in)** · Maintained by manavportfolio.in.
 
 Home-grown, re-imagined lending & underwriting suite UI - a design showcase built from the LendFlow screens in the [Selected FinTech Work](https://manavportfolio.in/case-study/selected-fintech-work) case study. Static multi-page HTML/CSS/JS, no build step.
 
@@ -15,7 +15,7 @@ Home-grown, re-imagined lending & underwriting suite UI - a design showcase buil
 
 Open `login.html`:
 
-- **Demo workspace:** `blessing@lendflow.in` + any password of 6+ characters
+- **Demo workspace:** `[EMAIL_ADDRESS]` + any password of 6+ characters
 - Or create an account from `signup.html`
 
 The session lives in `localStorage` (`js/services/auth.js`) and guards every app page (`data-auth="required"`). Sign out from the user chip.
