@@ -59,28 +59,34 @@ npx serve .
 │   ├── pages/              # auth, detail, wizard, settings logic
 │   └── main.js             # boot: guard, shell, icons, greeting
 ├── assets/                 # logo, self-hosted Inter
-└── skills/                 # managed copies from Manav-Design-Rull-Book
+└── skills/                 # managed copies from MP-Design-Rull-Book
 ```
 
 ## Notes
 
 - `LICENSE` and `NOTICE` at the root carry the ownership statement, permitted use and third-party notices. Ownership: **manavportfolio.in** - contact `contact@manavportfolio.in`. The legal pages (`license.html`, `terms.html`) mirror this.
-- Skills in `skills/` are managed copies synced from **Manav-Design-Rull-Book** - never edit them here; edit the book and run `node scripts/sync-skills.mjs --apply`.
+- Skills in `skills/` are managed copies synced from **MP-Design-Rull-Book** - never edit them here; edit the book and run `node scripts/sync-skills.mjs --apply`.
 - Inter is self-hosted in `assets/fonts/` so the design renders offline and without CDN dependencies.
 
 ## Licences
 
-This repository is governed by the licence in the root [`LICENSE`](LICENSE) file
-(ManavPortfolio Proprietary). Other Manav Portfolio licences are maintained on the
-portfolio and apply only as described for this project below — they do not all
-govern the same files at the same time.
+This repository is **mixed-license and source-available** - it is not open source.
+The root [`LICENSE`](LICENSE) is the primary project licence (ManavPortfolio Proprietary); other Manav
+Portfolio licences apply only to the content types described below, and
+third-party material always keeps its original licence.
 
 | Licence | How it applies to this project | Details |
 | --- | --- | --- |
 | ManavPortfolio Proprietary | This concept — its screens, flows, branding and copy — is Manav Portfolio property, published as an imaginary concept based on professional experience. Educational and inspirational viewing is welcome; any other use requires prior written permission. | [licensing-proprietary](https://manavportfolio.in/licensing-proprietary.html) |
 | PolyForm Noncommercial | Reference only — would apply if this concept is released as a personal website or React application. | [licensing-polyform](https://manavportfolio.in/licensing-polyform.html) |
-| CC BY-NC 4.0 | Reference only — applies if AI Agent Skills or prompt collections are added to this repository. | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
+| CC BY-NC 4.0 | Applies to Manav Tyagi's original skill instructions and prompt collections; imported third-party skills keep their own licences (see THIRD-PARTY-NOTICES.md). | [licensing-cc-by-nc](https://manavportfolio.in/licensing-cc-by-nc.html) |
 | CC BY-NC-ND 4.0 | Reference only — applies to original illustrations if any are added to this repository. | [licensing-cc-by-nc-nd](https://manavportfolio.in/licensing-cc-by-nc-nd.html) |
+
+- Imported skills, libraries, fonts, icons and images keep their upstream licences
+  and attribution - see [`THIRD-PARTY-NOTICES.md`](THIRD-PARTY-NOTICES.md).
+- Skills are synced from the central
+  [Manav Design Rule Book](https://github.com/Manav9495/MP-Design-Rull-Book);
+  see [`RULE-BOOK.md`](RULE-BOOK.md).
 
 For licensing or collaboration enquiries, write to
 [contact@manavportfolio.in](mailto:contact@manavportfolio.in).
